@@ -690,9 +690,10 @@ html[data-dark="1"]:not([data-theme="retro"]) .vn-logo-img {
 .vn-anons-lead {
   margin: 0 0 6px;
   font-family: var(--font-serif);
-  font-size: 15.5px;
-  font-weight: 600;
-  color: var(--ink);
+  font-size: 15px;
+  font-weight: 400;
+  color: var(--muted);
+  line-height: 1.55;
 }
 
 .vn-anons-excerpt {
