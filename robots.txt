@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://obmenok.github.io/nabludatel/sitemap.xml

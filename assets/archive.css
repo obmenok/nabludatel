@@ -1,0 +1,1525 @@
+/* ==========================================================================
+   Вятский Наблюдатель — Архив 1991–2010
+   Modern Editorial Newsprint + Authentic Retro 2000s Toggle
+   ========================================================================== */
+
+:root {
+  --bg: #faf8f4;
+  --surface: #ffffff;
+  --surface-alt: #f3efe6;
+  --ink: #1c1b19;
+  --ink-strong: #11100e;
+  --muted: #5f5b52;
+  --accent: #184e77;
+  --accent-hover: #0e3554;
+  --btn-bg: #184e77;
+  --btn-bg-hover: #0e3554;
+  --rubric: #8b2635;
+  --rule: #ded8cc;
+  --rule-strong: #2c2a26;
+  --shadow: 0 1px 3px rgba(28, 27, 25, 0.06), 0 6px 20px rgba(28, 27, 25, 0.04);
+  --radius: 6px;
+  --font-serif: Georgia, "PT Serif", "Times New Roman", Times, serif;
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --article-size: 18px;
+}
+
+html[data-dark="1"]:not([data-theme="retro"]) {
+  --bg: #151618;
+  --surface: #1e2023;
+  --surface-alt: #26292e;
+  --ink: #e4e2dc;
+  --ink-strong: #f6f4ef;
+  --muted: #9e9a90;
+  --accent: #6cb4ee;
+  --accent-hover: #9cd0f8;
+  --btn-bg: #1f5c8f;
+  --btn-bg-hover: #2972ae;
+  --rubric: #e07a85;
+  --rule: #33363c;
+  --rule-strong: #6b6860;
+  --shadow: 0 2px 12px rgba(0, 0, 0, 0.35);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+  transition: color 0.15s ease, border-color 0.15s ease;
+}
+
+a:hover {
+  color: var(--accent-hover);
+  text-decoration: underline;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* ---------- Layout Shell ---------- */
+.vn-wrap {
+  max-width: 1060px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* ---------- Top Utility Strip ---------- */
+.vn-topbar {
+  background: var(--surface-alt);
+  border-bottom: 1px solid var(--rule);
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.vn-topbar-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 7px 0;
+  flex-wrap: wrap;
+}
+
+.vn-topbar-meta {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.vn-controls {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.vn-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 10px;
+  border: 1px solid var(--rule);
+  border-radius: 4px;
+  background: var(--surface);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: 12.5px;
+  font-weight: 500;
+  cursor: pointer;
+  line-height: 1.3;
+  transition: background 0.15s, border-color 0.15s, color 0.15s;
+}
+
+.vn-btn:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.vn-btn-retro {
+  border-color: #c2b9a7;
+}
+
+.vn-font-controls {
+  display: inline-flex;
+  gap: 3px;
+}
+
+.vn-font-controls .vn-btn {
+  padding: 4px 7px;
+  font-weight: 600;
+}
+
+/* ---------- Masthead ---------- */
+.vn-header {
+  background: var(--surface);
+  border-bottom: 3px double var(--rule-strong);
+}
+
+.vn-masthead {
+  text-align: center;
+  padding: 22px 0 14px;
+}
+
+.vn-logo-link {
+  display: inline-block;
+  text-decoration: none;
+}
+
+.vn-logo-img {
+  display: block;
+  margin: 0 auto;
+  max-width: 480px;
+  width: 100%;
+  height: auto;
+}
+
+html[data-dark="1"]:not([data-theme="retro"]) .vn-logo-img {
+  filter: invert(1) brightness(0.95);
+}
+
+.vn-retro-banner {
+  display: none;
+}
+
+.vn-tagline {
+  margin: 8px 0 0;
+  font-size: 13px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+/* ---------- Main Navigation ---------- */
+.vn-nav {
+  border-top: 1px solid var(--rule);
+  padding: 10px 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.vn-nav-links {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  flex-wrap: wrap;
+  font-size: 14.5px;
+  font-weight: 500;
+}
+
+.vn-nav-links a {
+  color: var(--ink);
+}
+
+.vn-nav-links a:hover,
+.vn-nav-links a.active {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.vn-nav-search {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.vn-nav-search input[type="search"] {
+  padding: 6px 11px;
+  border: 1px solid var(--rule);
+  border-radius: 4px;
+  background: var(--bg);
+  color: var(--ink);
+  font-size: 13.5px;
+  width: 210px;
+  font-family: var(--font-sans);
+}
+
+.vn-nav-search input[type="search"]:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+
+.vn-nav-search button {
+  padding: 6px 13px;
+  border: 1px solid var(--btn-bg);
+  border-radius: 4px;
+  background: var(--btn-bg);
+  color: #ffffff;
+  font-size: 13.5px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.vn-nav-search button:hover {
+  background: var(--btn-bg-hover);
+}
+
+/* ---------- Breadcrumbs ---------- */
+.vn-breadcrumbs {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 18px 0 14px;
+  font-size: 13.5px;
+  color: var(--muted);
+}
+
+.vn-breadcrumbs a {
+  color: var(--muted);
+}
+
+.vn-breadcrumbs a:hover {
+  color: var(--accent);
+}
+
+.vn-breadcrumbs .sep {
+  opacity: 0.55;
+}
+
+/* ---------- Main Content ---------- */
+.vn-main {
+  padding: 18px 0 48px;
+}
+
+/* ---------- Hero Search (Homepage) ---------- */
+.vn-hero {
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  padding: 26px 28px;
+  margin-bottom: 26px;
+  box-shadow: var(--shadow);
+  text-align: center;
+}
+
+.vn-hero h1 {
+  margin: 0 0 8px;
+  font-family: var(--font-serif);
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--ink-strong);
+  line-height: 1.25;
+}
+
+.vn-hero-sub {
+  margin: 0 auto 18px;
+  max-width: 660px;
+  color: var(--muted);
+  font-size: 15.5px;
+}
+
+.vn-hero-search {
+  display: flex;
+  max-width: 600px;
+  margin: 0 auto 16px;
+  gap: 8px;
+}
+
+.vn-hero-search input {
+  flex: 1;
+  padding: 11px 14px;
+  border: 1px solid var(--rule);
+  border-radius: 5px;
+  background: var(--bg);
+  color: var(--ink);
+  font-size: 15.5px;
+  font-family: var(--font-sans);
+}
+
+.vn-hero-search input:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+
+.vn-hero-search button {
+  padding: 11px 20px;
+  border: none;
+  border-radius: 5px;
+  background: var(--btn-bg);
+  color: #fff;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.vn-hero-search button:hover {
+  background: var(--btn-bg-hover);
+}
+
+.vn-stats {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  flex-wrap: wrap;
+  font-size: 13.5px;
+  color: var(--muted);
+}
+
+.vn-stats strong {
+  color: var(--ink-strong);
+}
+
+/* ---------- Section Headings ---------- */
+.vn-section-title {
+  margin: 0 0 14px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid var(--rule-strong);
+  font-family: var(--font-serif);
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--ink-strong);
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.vn-section-title small {
+  font-family: var(--font-sans);
+  font-size: 13px;
+  font-weight: 400;
+  color: var(--muted);
+}
+
+/* ---------- Years Grid (Homepage) ---------- */
+.vn-years-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(175px, 1fr));
+  gap: 12px;
+  margin-bottom: 32px;
+}
+
+.vn-year-card {
+  display: flex;
+  flex-direction: column;
+  padding: 14px 16px;
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  border-top: 3px solid var(--accent);
+  border-radius: var(--radius);
+  text-decoration: none;
+  color: var(--ink);
+  box-shadow: var(--shadow);
+  transition: transform 0.14s ease, border-color 0.14s ease, box-shadow 0.14s ease;
+}
+
+.vn-year-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--accent);
+  text-decoration: none;
+}
+
+.vn-year-num {
+  font-family: var(--font-serif);
+  font-size: 26px;
+  font-weight: 700;
+  color: var(--ink-strong);
+  line-height: 1.15;
+}
+
+.vn-year-meta {
+  margin-top: 4px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.vn-year-range {
+  margin-top: 6px;
+  font-size: 12px;
+  color: var(--accent);
+}
+
+/* ---------- Extra Sections Grid (Homepage) ---------- */
+.vn-extras-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+  margin-bottom: 32px;
+}
+
+.vn-extra-card {
+  display: block;
+  padding: 14px 16px;
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  text-decoration: none;
+  color: var(--ink);
+}
+
+.vn-extra-card:hover {
+  border-color: var(--accent);
+  text-decoration: none;
+}
+
+.vn-extra-card strong {
+  display: block;
+  font-size: 15.5px;
+  color: var(--accent);
+  margin-bottom: 4px;
+}
+
+.vn-extra-card span {
+  font-size: 13.5px;
+  color: var(--muted);
+}
+
+/* ---------- Editorial Foreword Card (Homepage) ---------- */
+.vn-foreword {
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  padding: 24px 28px;
+  box-shadow: var(--shadow);
+}
+
+.vn-foreword h2 {
+  margin: 0 0 12px;
+  font-family: var(--font-serif);
+  font-size: 21px;
+  color: var(--ink-strong);
+}
+
+.vn-foreword p {
+  margin: 0 0 12px;
+  font-family: var(--font-serif);
+  font-size: 16.5px;
+  line-height: 1.68;
+}
+
+.vn-foreword-sign {
+  text-align: right;
+  font-style: italic;
+  color: var(--muted);
+  margin-top: 14px;
+}
+
+/* ---------- Year Page: Months & Issues ---------- */
+.vn-pager {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin: 14px 0 22px;
+  padding: 10px 14px;
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  font-size: 14px;
+}
+
+.vn-pager a {
+  font-weight: 500;
+}
+
+.vn-pager-center {
+  font-weight: 600;
+  color: var(--ink-strong);
+}
+
+.vn-month-group {
+  margin-bottom: 26px;
+}
+
+.vn-month-title {
+  margin: 0 0 10px;
+  font-family: var(--font-serif);
+  font-size: 19px;
+  color: var(--rubric);
+  border-bottom: 1px solid var(--rule);
+  padding-bottom: 4px;
+  text-transform: capitalize;
+}
+
+.vn-issues-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+  gap: 12px;
+}
+
+.vn-issue-card {
+  display: flex;
+  flex-direction: column;
+  padding: 14px 16px;
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  color: var(--ink);
+  text-decoration: none;
+  box-shadow: var(--shadow);
+  transition: border-color 0.14s, transform 0.14s;
+}
+
+.vn-issue-card:hover {
+  border-color: var(--accent);
+  transform: translateY(-1px);
+  text-decoration: none;
+}
+
+.vn-issue-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.vn-issue-num {
+  font-family: var(--font-serif);
+  font-size: 17.5px;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.vn-issue-count {
+  font-size: 12.5px;
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+.vn-issue-previews {
+  margin: 0;
+  padding-left: 16px;
+  font-size: 13.5px;
+  color: var(--muted);
+  line-height: 1.45;
+}
+
+.vn-issue-previews li {
+  margin-bottom: 3px;
+}
+
+/* ---------- Issue TOC Page (anons.htm) ---------- */
+.vn-issue-header {
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  padding: 20px 24px;
+  margin-bottom: 18px;
+  box-shadow: var(--shadow);
+}
+
+.vn-issue-header h1 {
+  margin: 0 0 12px;
+  font-family: var(--font-serif);
+  font-size: 26px;
+  color: var(--ink-strong);
+  line-height: 1.25;
+}
+
+.vn-rubric-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.vn-rubric-pill {
+  display: inline-block;
+  padding: 4px 10px;
+  background: var(--surface-alt);
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  font-size: 13px;
+  color: var(--ink);
+}
+
+.vn-rubric-pill:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.vn-rubric-block {
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  padding: 18px 24px;
+  margin-bottom: 16px;
+  box-shadow: var(--shadow);
+}
+
+.vn-rubric-heading {
+  margin: 0 0 14px;
+  padding-bottom: 6px;
+  border-bottom: 2px solid var(--rule);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--rubric);
+}
+
+.vn-anons-item {
+  padding: 12px 0;
+  border-bottom: 1px solid var(--rule);
+}
+
+.vn-anons-item:last-child {
+  border-bottom: none;
+  padding-bottom: 2px;
+}
+
+.vn-anons-item:first-of-type {
+  padding-top: 2px;
+}
+
+.vn-anons-title {
+  display: inline-block;
+  font-family: var(--font-serif);
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--ink-strong);
+  line-height: 1.3;
+  margin-bottom: 6px;
+}
+
+.vn-anons-title:hover {
+  color: var(--accent);
+}
+
+.vn-anons-lead {
+  margin: 0 0 6px;
+  font-family: var(--font-serif);
+  font-size: 15.5px;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.vn-anons-excerpt {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 15px;
+  color: var(--muted);
+  line-height: 1.55;
+}
+
+/* ---------- Article Page ---------- */
+.vn-article-card {
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  padding: 32px 42px;
+  max-width: 820px;
+  margin: 0 auto 22px;
+  box-shadow: var(--shadow);
+}
+
+.vn-article-meta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 14px;
+  margin-bottom: 12px;
+  font-size: 13.5px;
+  color: var(--muted);
+}
+
+.vn-article-rubric {
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--rubric);
+}
+
+.vn-article-title {
+  margin: 0 0 16px;
+  font-family: var(--font-serif);
+  font-size: 31px;
+  font-weight: 700;
+  line-height: 1.22;
+  color: var(--ink-strong);
+}
+
+.vn-article-lead {
+  margin: 0 0 22px;
+  padding: 12px 16px;
+  border-left: 3px solid var(--accent);
+  background: var(--surface-alt);
+  font-family: var(--font-serif);
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.5;
+  color: var(--ink-strong);
+}
+
+.vn-article-body {
+  font-family: var(--font-serif);
+  font-size: var(--article-size);
+  line-height: 1.72;
+  color: var(--ink);
+  overflow-wrap: break-word;
+}
+
+.vn-article-body p {
+  margin: 0 0 1em;
+}
+
+.vn-article-body h2,
+.vn-article-body h3,
+.vn-article-body .vn-subhead {
+  margin: 1.5em 0 0.6em;
+  font-family: var(--font-serif);
+  font-size: 1.18em;
+  font-weight: 700;
+  color: var(--ink-strong);
+  line-height: 1.35;
+}
+
+.vn-article-body img {
+  display: block;
+  margin: 18px auto;
+  border-radius: 4px;
+}
+
+.vn-article-body table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 16px 0;
+  font-size: 0.92em;
+}
+
+.vn-article-body td,
+.vn-article-body th {
+  border: 1px solid var(--rule);
+  padding: 6px 10px;
+  text-align: left;
+}
+
+.vn-article-author {
+  margin-top: 24px;
+  padding-top: 14px;
+  border-top: 1px solid var(--rule);
+  font-family: var(--font-sans);
+  font-size: 14.5px;
+  font-weight: 600;
+  color: var(--muted);
+  text-align: right;
+}
+
+.vn-article-nav {
+  max-width: 820px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  gap: 10px;
+  align-items: center;
+  padding: 14px 18px;
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  font-size: 14px;
+}
+
+.vn-article-nav .nav-prev {
+  text-align: left;
+}
+
+.vn-article-nav .nav-toc {
+  text-align: center;
+  font-weight: 600;
+}
+
+.vn-article-nav .nav-next {
+  text-align: right;
+}
+
+/* ---------- Footer ---------- */
+.vn-footer {
+  border-top: 1px solid var(--rule);
+  background: var(--surface);
+  padding: 22px 0 30px;
+  font-size: 13.5px;
+  color: var(--muted);
+  text-align: center;
+}
+
+.vn-footer-links {
+  margin-bottom: 8px;
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.vn-footer p {
+  margin: 4px 0;
+}
+
+/* ---------- Search Page (Pagefind) ---------- */
+.vn-search-box {
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  padding: 24px 28px;
+  box-shadow: var(--shadow);
+}
+
+.vn-search-box h1 {
+  margin: 0 0 8px;
+  font-family: var(--font-serif);
+  font-size: 26px;
+  color: var(--ink-strong);
+}
+
+.vn-search-note {
+  margin: 0 0 18px;
+  color: var(--muted);
+  font-size: 14.5px;
+}
+
+/* ---------- News Wire (Lenta) ---------- */
+.vn-lenta-panel {
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  padding: 20px 24px;
+  margin-bottom: 18px;
+  box-shadow: var(--shadow);
+}
+
+.vn-lenta-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.vn-lenta-list li {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  padding: 9px 0;
+  border-bottom: 1px solid var(--rule);
+}
+
+.vn-lenta-list li:last-child {
+  border-bottom: none;
+}
+
+.vn-lenta-date {
+  flex: 0 0 135px;
+  font-size: 13px;
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+.vn-lenta-link {
+  font-family: var(--font-serif);
+  font-size: 16.5px;
+  color: var(--ink-strong);
+  line-height: 1.4;
+}
+
+.vn-lenta-link:hover {
+  color: var(--accent);
+}
+
+.vn-lenta-months {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.vn-lenta-year-row {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  flex-wrap: wrap;
+  font-size: 13.5px;
+}
+
+.vn-lenta-year-row strong {
+  min-width: 44px;
+  color: var(--ink-strong);
+}
+
+.vn-lenta-year-row a {
+  padding: 2px 8px;
+  background: var(--surface-alt);
+  border: 1px solid var(--rule);
+  border-radius: 4px;
+  font-size: 12.5px;
+  color: var(--ink);
+}
+
+.vn-lenta-year-row a:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.vn-pagination {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  align-items: center;
+  margin-top: 12px;
+  font-size: 13.5px;
+}
+
+.vn-pagination a,
+.vn-pagination span.current {
+  display: inline-block;
+  padding: 4px 9px;
+  border: 1px solid var(--rule);
+  border-radius: 4px;
+  background: var(--surface);
+  color: var(--ink);
+}
+
+.vn-pagination span.current {
+  background: var(--btn-bg);
+  border-color: var(--btn-bg);
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.vn-pagination a:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.vn-all-pages {
+  margin-top: 10px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.vn-all-pages summary {
+  cursor: pointer;
+  color: var(--accent);
+  margin-bottom: 8px;
+}
+
+/* ---------- Guestbook ---------- */
+.vn-notice {
+  background: var(--surface-alt);
+  border: 1px solid var(--rule);
+  border-left: 3px solid var(--accent);
+  border-radius: var(--radius);
+  padding: 12px 16px;
+  margin-bottom: 18px;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.vn-gb-card {
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  padding: 16px 20px;
+  margin-bottom: 12px;
+  box-shadow: var(--shadow);
+}
+
+.vn-gb-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding-bottom: 8px;
+  margin-bottom: 10px;
+  border-bottom: 1px solid var(--rule);
+}
+
+.vn-gb-author {
+  font-weight: 700;
+  font-size: 15.5px;
+  color: var(--ink-strong);
+}
+
+.vn-gb-meta {
+  font-size: 12.5px;
+  color: var(--muted);
+}
+
+.vn-gb-body {
+  font-family: var(--font-serif);
+  font-size: 16px;
+  line-height: 1.62;
+  color: var(--ink);
+  overflow-wrap: break-word;
+}
+
+.vn-gb-body p {
+  margin: 0 0 0.75em;
+}
+
+.vn-gb-body p:last-child {
+  margin-bottom: 0;
+}
+
+/* ---------- Polls (vote.htm) ---------- */
+.vn-poll-card {
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  padding: 18px 22px;
+  margin-bottom: 14px;
+  box-shadow: var(--shadow);
+}
+
+.vn-poll-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+
+.vn-poll-q {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 18.5px;
+  font-weight: 700;
+  color: var(--ink-strong);
+  line-height: 1.35;
+}
+
+.vn-poll-date {
+  font-size: 13px;
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+.vn-poll-row {
+  margin-bottom: 9px;
+}
+
+.vn-poll-row-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 14.5px;
+  margin-bottom: 3px;
+}
+
+.vn-poll-bar-bg {
+  height: 8px;
+  background: var(--surface-alt);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.vn-poll-bar-fill {
+  height: 100%;
+  background: var(--accent);
+  border-radius: 4px;
+}
+
+.vn-poll-total {
+  margin-top: 10px;
+  font-size: 13px;
+  color: var(--muted);
+  text-align: right;
+}
+
+/* Retro overrides for Lenta, Guestbook, Polls */
+html[data-theme="retro"] .vn-lenta-panel,
+html[data-theme="retro"] .vn-gb-card,
+html[data-theme="retro"] .vn-poll-card {
+  border: 1px solid #c0c0c0;
+  padding: 10px 12px;
+}
+
+html[data-theme="retro"] .vn-gb-head {
+  background: #dedede;
+  padding: 4px 8px;
+  margin: -10px -12px 8px;
+}
+
+html[data-theme="retro"] .vn-gb-body {
+  background: #f2f7ff;
+  padding: 8px;
+  font-size: 10pt;
+}
+
+html[data-theme="retro"] .vn-poll-head {
+  background: #6090c0;
+  color: #ffffff;
+  padding: 5px 8px;
+  margin: -10px -12px 10px;
+}
+
+html[data-theme="retro"] .vn-poll-q,
+html[data-theme="retro"] .vn-poll-date {
+  color: #ffffff;
+  font-size: 10.5pt;
+}
+
+html[data-theme="retro"] .vn-poll-bar-fill {
+  background: #006699;
+}
+
+@media (max-width: 720px) {
+  .vn-lenta-list li {
+    flex-direction: column;
+    gap: 2px;
+  }
+  .vn-lenta-date {
+    flex: none;
+  }
+}
+
+/* ==========================================================================
+   RETRO 2000s THEME (Authentic nabludatel.ru 2001–2005 look)
+   ========================================================================== */
+html[data-theme="retro"] {
+  --bg: #ffffff;
+  --surface: #ffffff;
+  --surface-alt: #dfdfdf;
+  --ink: #000000;
+  --ink-strong: #000080;
+  --muted: #444444;
+  --accent: #000080;
+  --accent-hover: #cc0000;
+  --rubric: #000080;
+  --rule: #c0c0c0;
+  --rule-strong: #006699;
+  --shadow: none;
+  --radius: 0px;
+  --font-serif: Helvetica, Arial, Verdana, sans-serif;
+  --font-sans: Helvetica, Arial, Verdana, sans-serif;
+}
+
+html[data-theme="retro"] body {
+  font-family: Helvetica, Arial, Verdana, sans-serif;
+  font-size: 10pt;
+  line-height: 1.38;
+  background: #ffffff;
+  color: #000000;
+}
+
+html[data-theme="retro"] a {
+  color: navy;
+  text-decoration: underline;
+}
+
+html[data-theme="retro"] a:hover {
+  color: red;
+  text-decoration: none;
+}
+
+html[data-theme="retro"] .vn-wrap {
+  max-width: 980px;
+  padding: 0 10px;
+}
+
+html[data-theme="retro"] .vn-topbar {
+  background: #eeeeee;
+  border-bottom: 1px solid #cccccc;
+  font-size: 9pt;
+}
+
+html[data-theme="retro"] .vn-header {
+  border-bottom: none;
+}
+
+html[data-theme="retro"] .vn-masthead {
+  padding: 8px 0 4px;
+}
+
+html[data-theme="retro"] .vn-logo-img {
+  max-width: 390px;
+}
+
+html[data-theme="retro"] .vn-retro-banner {
+  display: block;
+  margin-top: 6px;
+  padding: 3px 6px;
+  background: #eeeeee;
+  color: #766a3c;
+  font-size: 11pt;
+  font-weight: bold;
+  text-align: center;
+  border-top: 2px solid #006699;
+  border-bottom: 2px solid #006699;
+}
+
+html[data-theme="retro"] .vn-tagline {
+  display: none;
+}
+
+html[data-theme="retro"] .vn-nav {
+  background: #dfdfdf;
+  border: 1px solid #cccccc;
+  padding: 5px 10px;
+  margin-top: 4px;
+}
+
+html[data-theme="retro"] .vn-nav-links {
+  font-size: 9pt;
+  gap: 10px;
+}
+
+html[data-theme="retro"] .vn-nav-search input[type="search"] {
+  background: #ffffff;
+  border: 1px solid #808080;
+  border-radius: 0;
+  font-size: 9pt;
+  padding: 2px 5px;
+}
+
+html[data-theme="retro"] .vn-nav-search button {
+  background: #c9c9c9;
+  color: #000000;
+  border: 1px outset #999999;
+  border-radius: 0;
+  font-size: 9pt;
+  padding: 2px 8px;
+}
+
+html[data-theme="retro"] .vn-btn {
+  border: 1px outset #999999;
+  border-radius: 0;
+  background: #e4e4e4;
+  color: #000000;
+  font-size: 8.5pt;
+  padding: 2px 7px;
+}
+
+html[data-theme="retro"] .vn-btn-dark {
+  display: none;
+}
+
+html[data-theme="retro"] .vn-hero {
+  border: 1px solid #cccccc;
+  padding: 12px 14px;
+  margin-bottom: 14px;
+  text-align: left;
+  background: #f5f5f5;
+}
+
+html[data-theme="retro"] .vn-hero h1 {
+  background: #006699;
+  color: #ffffff;
+  font-size: 11pt;
+  padding: 4px 8px;
+  margin: -12px -14px 10px;
+  text-align: center;
+}
+
+html[data-theme="retro"] .vn-section-title {
+  background: #c9dfef;
+  color: navy;
+  font-size: 11pt;
+  padding: 3px 8px;
+  border-bottom: none;
+  margin-bottom: 8px;
+}
+
+html[data-theme="retro"] .vn-years-grid {
+  grid-template-columns: repeat(auto-fill, minmax(145px, 1fr));
+  gap: 6px;
+}
+
+html[data-theme="retro"] .vn-year-card {
+  padding: 6px 8px;
+  border: 1px solid #c0c0c0;
+  border-top: 2px solid #006699;
+  background: #f9f9f9;
+}
+
+html[data-theme="retro"] .vn-year-num {
+  font-size: 13pt;
+  color: navy;
+}
+
+html[data-theme="retro"] .vn-issue-header {
+  padding: 0 0 8px;
+  border: none;
+}
+
+html[data-theme="retro"] .vn-issue-header h1 {
+  background: #006699;
+  color: #ffffff;
+  font-size: 11pt;
+  padding: 4px 8px;
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+html[data-theme="retro"] .vn-rubric-pill {
+  background: transparent;
+  border: none;
+  padding: 0 4px;
+  font-size: 9pt;
+  color: navy;
+  text-decoration: underline;
+}
+
+html[data-theme="retro"] .vn-rubric-block {
+  border: none;
+  padding: 0;
+  margin-bottom: 14px;
+}
+
+html[data-theme="retro"] .vn-rubric-heading {
+  background: #c9dfef;
+  color: navy;
+  font-size: 11pt;
+  text-transform: none;
+  letter-spacing: 0;
+  padding: 2px 6px;
+  border-bottom: none;
+  margin-bottom: 6px;
+}
+
+html[data-theme="retro"] .vn-anons-item {
+  border-bottom: none;
+  padding: 4px 0 8px;
+}
+
+html[data-theme="retro"] .vn-anons-title {
+  display: block;
+  background: #dfdfdf;
+  color: navy;
+  font-size: 10pt;
+  padding: 2px 6px;
+  text-decoration: underline;
+}
+
+html[data-theme="retro"] .vn-anons-title::before {
+  content: "•• ";
+}
+
+html[data-theme="retro"] .vn-anons-lead {
+  background: #efefef;
+  color: navy;
+  font-size: 10pt;
+  padding: 2px 6px;
+  margin: 4px 0;
+}
+
+html[data-theme="retro"] .vn-anons-excerpt {
+  font-size: 10pt;
+  color: #000000;
+  text-indent: 2em;
+}
+
+html[data-theme="retro"] .vn-article-card {
+  max-width: 100%;
+  border: none;
+  padding: 4px 0;
+}
+
+html[data-theme="retro"] .vn-article-meta {
+  background: #006699;
+  color: #ffffff;
+  padding: 3px 8px;
+  font-size: 10pt;
+  margin-bottom: 6px;
+}
+
+html[data-theme="retro"] .vn-article-meta a,
+html[data-theme="retro"] .vn-article-rubric {
+  color: #ffffff;
+  text-transform: none;
+  letter-spacing: 0;
+}
+
+html[data-theme="retro"] .vn-article-title {
+  background: #dfdfdf;
+  color: navy;
+  font-size: 11pt;
+  padding: 3px 8px;
+  margin-bottom: 8px;
+}
+
+html[data-theme="retro"] .vn-article-title::before {
+  content: "•• ";
+}
+
+html[data-theme="retro"] .vn-article-lead {
+  background: #efefef;
+  border-left: none;
+  color: navy;
+  font-size: 10.5pt;
+  padding: 3px 8px;
+  margin-bottom: 10px;
+}
+
+html[data-theme="retro"] .vn-article-body {
+  font-size: 10pt;
+  line-height: 1.42;
+}
+
+html[data-theme="retro"] .vn-article-body p {
+  text-indent: 2em;
+  margin: 0 0 0.7em;
+}
+
+html[data-theme="retro"] .vn-article-body .vn-subhead {
+  background: #efefef;
+  color: navy;
+  font-size: 10.5pt;
+  padding: 2px 6px;
+  text-indent: 0;
+}
+
+html[data-theme="retro"] .vn-article-nav {
+  max-width: 100%;
+  background: #eeeeee;
+  border: 1px solid #cccccc;
+  padding: 6px 10px;
+  font-size: 9.5pt;
+}
+
+/* ---------- Mobile Responsive ---------- */
+@media (max-width: 720px) {
+  .vn-wrap {
+    padding: 0 12px;
+  }
+
+  .vn-article-card {
+    padding: 20px 18px;
+  }
+
+  .vn-article-title {
+    font-size: 24px;
+  }
+
+  .vn-hero {
+    padding: 18px 16px;
+  }
+
+  .vn-hero h1 {
+    font-size: 22px;
+  }
+
+  .vn-hero-search {
+    flex-direction: column;
+  }
+
+  .vn-nav-search {
+    width: 100%;
+  }
+
+  .vn-nav-search input[type="search"] {
+    flex: 1;
+    width: auto;
+  }
+
+  .vn-article-nav {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .vn-article-nav .nav-prev,
+  .vn-article-nav .nav-next {
+    text-align: center;
+  }
+}
