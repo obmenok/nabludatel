@@ -75,6 +75,45 @@
       });
     });
 
+    // Interactive rubric filter pills on 2010-2019 monthly index pages
+    var filterBtns = document.querySelectorAll("button.vn-rubric-pill[data-filter-rubric]");
+    if (filterBtns.length > 0) {
+      var items = document.querySelectorAll(".vn-anons-item[data-rubric]");
+      var heading = document.querySelector(".vn-rubric-heading[data-month-heading]");
+      var activeRubric = "";
+
+      function applyRubricFilter(rub) {
+        activeRubric = rub;
+        var shown = 0;
+        items.forEach(function (it) {
+          var match = !rub || it.getAttribute("data-rubric") === rub;
+          it.hidden = !match;
+          if (match) shown++;
+        });
+        filterBtns.forEach(function (b) {
+          var isAct = (b.getAttribute("data-filter-rubric") || "") === rub;
+          b.classList.toggle("active", isAct);
+          b.setAttribute("aria-pressed", isAct ? "true" : "false");
+        });
+        if (heading) {
+          heading.textContent = rub
+            ? "Публикации месяца — " + rub + " (" + shown + ")"
+            : "Публикации месяца";
+        }
+      }
+
+      filterBtns.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var rub = btn.getAttribute("data-filter-rubric") || "";
+          if (rub && rub === activeRubric) {
+            applyRubricFilter("");
+          } else {
+            applyRubricFilter(rub);
+          }
+        });
+      });
+    }
+
     // Keyboard navigation: Alt+Left / Alt+Right for prev/next article or issue
     document.addEventListener("keydown", function (ev) {
       if (!ev.altKey || ev.ctrlKey || ev.metaKey) return;

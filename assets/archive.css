@@ -1826,6 +1826,45 @@ html[data-theme="retro"] .vn-year-card--web:hover {
   white-space: nowrap;
 }
 
+button.vn-rubric-pill {
+  font-family: var(--font-sans);
+  cursor: pointer;
+  transition: background 0.14s ease, border-color 0.14s ease, color 0.14s ease;
+}
+
+button.vn-rubric-pill:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+button.vn-rubric-pill.active {
+  background: var(--btn-bg);
+  border-color: var(--btn-bg);
+  color: #ffffff;
+  font-weight: 600;
+}
+
+html[data-theme="retro"] button.vn-rubric-pill {
+  background: transparent;
+  border: none;
+  padding: 1px 5px;
+  font-size: 9pt;
+  color: navy;
+  text-decoration: underline;
+}
+
+html[data-theme="retro"] button.vn-rubric-pill:hover {
+  color: red;
+  text-decoration: none;
+}
+
+html[data-theme="retro"] button.vn-rubric-pill.active {
+  background: #006699;
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
 .vn-lead-figure {
   margin: 0 0 20px;
 }

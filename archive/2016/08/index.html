@@ -72,15 +72,15 @@
     </div>
 
     <div class="vn-issue-header">
-      <h1>Август 2016 года <small>(300 материалов • 444 комментария)</small></h1>
+      <h1>Август 2016 года <small>(300 публикаций • <span class="vn-nowrap">💬&nbsp;444</span>)</small></h1>
       <div class="vn-rubric-pills">
-        <span class="vn-rubric-pill">Новости (221)</span><span class="vn-rubric-pill">Блоги (70)</span><span class="vn-rubric-pill">Народные новости (9)</span>
+        <button type="button" class="vn-rubric-pill active" data-filter-rubric="" aria-pressed="true">Все (300)</button><button type="button" class="vn-rubric-pill" data-filter-rubric="Новости" aria-pressed="false">Новости (221)</button><button type="button" class="vn-rubric-pill" data-filter-rubric="Блоги" aria-pressed="false">Блоги (70)</button><button type="button" class="vn-rubric-pill" data-filter-rubric="Народные новости" aria-pressed="false">Народные новости (9)</button>
       </div>
     </div>
 
     <section class="vn-rubric-block">
-      <h2 class="vn-rubric-heading">Публикации месяца</h2>
-      <div class="vn-anons-item">
+      <h2 class="vn-rubric-heading" data-month-heading>Публикации месяца</h2>
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>31.08.2016</span>
@@ -89,7 +89,7 @@
         <a class="vn-anons-title" href="31_vopros-zakonnosti-svalki-v-osincax.htm">Игорь Васильев пообещал упростить получение льгот и изучить вопрос законности свалки в Осинцах</a>
         <p class="vn-anons-excerpt">Врио губернатора Кировской области Игорь Васильев 31 августа встретился с руководством регионального штаба Общероссийского народного фронта. Общественники подняли массу…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Блоги">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Блоги</span>
           <span>31.08.2016</span>
@@ -98,7 +98,7 @@
         <a class="vn-anons-title" href="31_nastoyashhij-kommunizm.htm">«Настоящий» коммунизм</a>
         <p class="vn-anons-excerpt">На прошлой неделе в газет «Вятский край» появился большой материал, посвященный работе кировского отделения партии «Коммунисты России». В нем авторы высказали много нелестных…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Блоги">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Блоги</span>
           <span>31.08.2016</span>
@@ -107,7 +107,7 @@
         <a class="vn-anons-title" href="31_kraevedcheskij-muzej-priglashaet.htm">Краеведческий музей приглашает…</a>
         <p class="vn-anons-excerpt">Дорогие друзья! Кировский областной краеведческий музей поздравляет Вас с Днём знаний и приглашает на мероприятия, посвящённые 1 сентября. У Вас есть возможность стать участником…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>31.08.2016</span>
@@ -116,7 +116,7 @@
         <a class="vn-anons-title" href="31_v-spk-bydanovo-beloxolunickogo-rajona.htm">Рахим Азимов вспахал поле в СПК «Быданово» Белохолуницкого района</a>
         <p class="vn-anons-excerpt">C деятельностью сельхозпредприятия «Быданово» Рахим Азимов ознакомился в ходе своей рабочей поездки по Белохолуницкому району. Сельхозпредприятие в деревне Быданово много лет…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>31.08.2016</span>
@@ -125,7 +125,7 @@
         <a class="vn-anons-title" href="31_gibeli-pozharnyx-v-maloj-subbotixe.htm">В ГУ МЧС уточнили обстоятельства гибели пожарных в Малой Субботихе</a>
         <p class="vn-anons-excerpt">Начальник Главного управления МЧС по Кировской области Михаил Лихачёв встретился с семьями погибших пожарных Алексея Шабалина и Алексея Широбокова. Он передал им от имени всего…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Блоги">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Блоги</span>
           <span>31.08.2016</span>
@@ -134,7 +134,7 @@
         <a class="vn-anons-title" href="31_medalej-afanasevcy-s-verxnekamcami-napoluchali.htm">Вот это праздник спорта! 200 медалей афанасьевцы с верхнекамцами наполучали</a>
         <p class="vn-anons-excerpt">Межрайонный спортивный фестиваль прошел в Кирсе. 28 августа в г.Кирсе состоялся межрайонный праздник «Спортивное Верхнекамье». Приглашение соседей — это своего рода ответ на…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Блоги">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Блоги</span>
           <span>31.08.2016</span>
@@ -143,7 +143,7 @@
         <a class="vn-anons-title" href="31_borok-skver-demyanovo-muzykalnaya-shkola.htm">ППМИ-2017. Борок — сквер, Демьяново — музыкальная школа</a>
         <p class="vn-anons-excerpt">В среду в Подосиновском районе, в соответствии с ранее опубликованном графиком, проведены собрания представителей на которых были определены проекты, которые будут осуществляться…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>31.08.2016</span>
@@ -152,7 +152,7 @@
         <a class="vn-anons-title" href="31_zagryzli-muzhchinu-pryamo-na-ulice.htm">В Кирово-Чепецке собаки загрызли мужчину прямо на улице</a>
         <p class="vn-anons-excerpt">Утром 30 августа в Кирово-Чепецке в районе гаражей, расположенных на улице Революции, был найден труп 53-летнего мужчины с признаками насильственной смерти. Как сообщили в…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Блоги">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Блоги</span>
           <span>31.08.2016</span>
@@ -161,7 +161,7 @@
         <a class="vn-anons-title" href="31_parkovochnye-vojny.htm">Парковочные войны</a>
         <p class="vn-anons-excerpt">Битва за парковку у дома — довольно распространенная картина в наши дни. Иногда даже доходит до драк, царапин на машинах и спускания колес. Мне, например, недавно положили под…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>31.08.2016</span>
@@ -170,7 +170,7 @@
         <a class="vn-anons-title" href="31_kinoteatr-pod-otkrytym-nebom-2.htm">Во дворе кинотеатра “Смена” развернулся кинотеатр под открытым небом</a>
         <p class="vn-anons-excerpt">27 августа более 300 зрителей кинотеатра “Смена” стали участниками всероссийской акции “Ночь кино”, которая впервые состоялась не только в нашем городе, но и по всей стране.…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>31.08.2016</span>
@@ -179,7 +179,7 @@
         <a class="vn-anons-title" href="31_tom-kak-otdoxnuli-v-arteke.htm">Победители конкурса сочинений о героях войны рассказали о том, как отдохнули в «Артеке»</a>
         <p class="vn-anons-excerpt">На днях из международного детского центра «Артек» вернулась первая группа кировских школьников — победителей конкурса сочинений о героях Великой Отечественной войны. Напомним…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>31.08.2016</span>
@@ -188,7 +188,7 @@
         <a class="vn-anons-title" href="31_o-narusheniyax-pri-kapitalnom-remonte.htm">Кировчане могут сообщить о нарушениях при капитальном ремонте</a>
         <p class="vn-anons-excerpt">«Горячая линия» по качеству капремонта начала работать в Кирове. Ее проводят сотрудники Центра общественного контроля в сфере ЖКХ Общественной палаты Кировской области. В период…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Блоги">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Блоги</span>
           <span>31.08.2016</span>
@@ -197,7 +197,7 @@
         <a class="vn-anons-title" href="31_km-magistralnoj-seti-peredachi-dannyx.htm">«Ростелеком» построил в Кирове более 5 км магистральной сети передачи данных</a>
         <p class="vn-anons-excerpt">В Кировской области в 2016 году «Ростелеком» модернизировал четыре участка магистральной оптической сети передачи данных. Наиболее масштабные работы велись в Кирове, в котором…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>31.08.2016</span>
@@ -206,7 +206,7 @@
         <a class="vn-anons-title" href="31_tushenii-pozhara-v-prigorode-kirova.htm">Два сотрудника МЧС погибли при тушении пожара в пригороде Кирова</a>
         <p class="vn-anons-excerpt">Трагедия произошла поздним вечером 30 августа в посёлке Малая Субботиха, где в переулке Полевой загорелся частный 2-квартирный жилой дом. По информации ГУ МЧС по Кировской…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>31.08.2016</span>
@@ -215,7 +215,7 @@
         <a class="vn-anons-title" href="31_otoplenie-kirovchane-budut-po-staromu.htm">Платить за отопление кировчане будут по-старому</a>
         <p class="vn-anons-excerpt">Администрация города Кирова озвучила решение, принятое по результатам опроса населения о выборе способа оплаты за услуги теплоснабжения. Напомним, горожанам предлагалось выбрать…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>31.08.2016</span>
@@ -224,7 +224,7 @@
         <a class="vn-anons-title" href="31_samuyu-krasivuyu-sotrudnicu-pravooxranitelnyx-organo.htm">В Кирове выбрали самую красивую сотрудницу правоохранительных органов</a>
         <p class="vn-anons-excerpt">В Кировском областном доме народного творчества состоялся ежегодный конкурс красоты среди сотрудниц силовых структур Кировской области «Королева в погонах». В конкурсе приняли…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>31.08.2016</span>
@@ -233,7 +233,7 @@
         <a class="vn-anons-title" href="31_raz-udaril-nozhom-sotrudnicu-kolonii.htm">В Кирово-Чепецке осужденный шесть раз ударил ножом сотрудницу колонии</a>
         <p class="vn-anons-excerpt">Инцидент произошел утром 20 августа. Как сообщает «Чепецк-Ньюс», 21-летний Иван Бабкин, тремя неделями ранее приговоренным судом к 240 часам обязательных работ, напился и напал…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>31.08.2016</span>
@@ -242,7 +242,7 @@
         <a class="vn-anons-title" href="31_tysyachu-rublej-iz-kassy-predpriyatiya.htm">В Малмыже осудили директора МУПа, присвоившего 1 тысячу рублей из кассы предприятия</a>
         <p class="vn-anons-excerpt">В Малмыжском районе вынесли приговор директору МУП «Топливо», оплатившему штраф за счет денежных средств возглавляемого им предприятия. Как было установлено в суде, руководитель…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>30.08.2016</span>
@@ -251,7 +251,7 @@
         <a class="vn-anons-title" href="30_magnit-nakazali-za-pomexi-televeshhaniyu.htm">«Магнит» наказали за помехи телевещанию</a>
         <p class="vn-anons-excerpt">Оказывается, продуктовый магазин у дома может глушить в квартирах телепередачи. В Арбитражный суд Кировской области обратилось акционерное общество «Тандер» из Краснодара…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Блоги">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Блоги</span>
           <span>30.08.2016</span>
@@ -260,7 +260,7 @@
         <a class="vn-anons-title" href="30_do-serdca-ya-by-razdelas.htm">Никто кроме нее «Если бы можно было раздеться до сердца, я бы разделась»</a>
         <p class="vn-anons-excerpt">19 августа исполнилось ровно 25 лет ГКЧП – если кто еще помнит, что это такое. В драмтеатре в этот знаменательный день было устроено бесплатное зрелище, попасть на которое…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Блоги">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Блоги</span>
           <span>30.08.2016</span>
@@ -269,7 +269,7 @@
         <a class="vn-anons-title" href="30_kreditnoj-kartoj-vyatka-bank-2.htm">Экономьте на процентах с кредитной картой «Вятка Банк»!</a>
         <p class="vn-anons-excerpt">Часто возникает ситуация, когда купить какую-то вещь нужно «здесь и сейчас», а денег нет. Кредитная карта «Вятка Банк» — это ваш «запасной» кошелек, который поможет покрыть…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Блоги">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Блоги</span>
           <span>30.08.2016</span>
@@ -278,7 +278,7 @@
         <a class="vn-anons-title" href="30_vapka-ocenili-na-regionalnom-urovne.htm">Взаимодействие филиала «КЧХК» АО «ОХК «УРАЛХИМ» и ВАПКа оценили на региональном уровне</a>
         <p class="vn-anons-excerpt">На базе филиала «КЧХК» АО «ОХК «УРАЛХИМ» в рамках совещания на тему: «Создание условий для подготовки кадров, востребованных на рынке труда: опыт, проблемы, приоритеты» прошла…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>30.08.2016</span>
@@ -287,7 +287,7 @@
         <a class="vn-anons-title" href="30_sadovodov-i-zashhishhayushhem-ix-prava.htm">Россия остро нуждается в новом законе, регулирующем деятельность садоводов и защищающем их права</a>
         <p class="vn-anons-excerpt">Так считает председатель общероссийской общественной организации «Садоводы России», популярный теле– и радиоведущий, основатель газеты «Ваши шесть соток» Андрей Туманов. В…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>30.08.2016</span>
@@ -296,7 +296,7 @@
         <a class="vn-anons-title" href="30_kirovchanina-pogibshego-v-1942-godu.htm">В Белгородской области найдены останки кировчанина, погибшего в 1942 году</a>
         <p class="vn-anons-excerpt">Уральские поисковики нашли останки уроженца Кирова, погибшего предположительно в июле 1942 года в Белгородской области. Сейчас волонтеры разыскивают его родственников. Об этом…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>30.08.2016</span>
@@ -305,7 +305,7 @@
         <a class="vn-anons-title" href="30_na-cheloveka-proizvedut-otstrel-zhivotnyx.htm">В Верхнекамском районе после нападения медведя на человека произведут отстрел животных</a>
         <p class="vn-anons-excerpt">Охотнадзор Кировской области проведет мероприятия по регулированию численности медведя в Верхнекамском районе. Такое решение было принято в целях обеспечения безопасности…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>30.08.2016</span>
@@ -314,7 +314,7 @@
         <a class="vn-anons-title" href="30_turnir-po-funkcionalnomu-mnogoboryu-crossfit.htm">В Кирово-Чепецке прошёл первый в истории города турнир по функциональному многоборью CROSSFIT</a>
         <p class="vn-anons-excerpt">Одним из участников соревнований стал депутат Государственной Думы Сергей Доронин. CROSSFIT – это ещё молодая, но уже достаточно популярная спортивная дисциплина, вобравшая в…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>30.08.2016</span>
@@ -323,7 +323,7 @@
         <a class="vn-anons-title" href="30_remont-dorog-v-2017-godu.htm">В Кировской области стартовало голосование за ремонт дорог в 2017 году</a>
         <p class="vn-anons-excerpt">Общественная палата Кировской области приступила к очередному этапу общественного контроля за ремонтом дорог. На этот раз жителям региона предлагается проголосовать за те, улицы…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>30.08.2016</span>
@@ -332,7 +332,7 @@
         <a class="vn-anons-title" href="30_bilety-na-shou-lvy-afriki.htm">В честь 97-летия Росгосцирка в Кирове дарят билеты на шоу «Львы Африки»</a>
         <p class="vn-anons-excerpt">26 августа Российская государственная цирковая компания («Росгосцирк») отметила свое 97-летие. В честь этой даты в кировском цирке приготовили приятный сюрприз всем горожанам. В…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>30.08.2016</span>
@@ -341,7 +341,7 @@
         <a class="vn-anons-title" href="30_kirova-vyberet-luchshix-zhurnalistov-goroda.htm">Администрация Кирова выберет лучших журналистов города</a>
         <p class="vn-anons-excerpt">Во вторник, 30 августа члены жюри восьмого городского конкурса журналистских работ «Мой город» поведут итоги работы. Как отмечают в мэрии, особенностью нынешнего конкурса…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>30.08.2016</span>
@@ -350,7 +350,7 @@
         <a class="vn-anons-title" href="30_ee-budku-na-15-metrov.htm">В Опаринском районе волки разорвали собаку, протащив ее будку на 15 метров</a>
         <p class="vn-anons-excerpt">Инцидент произошел около двух недель назад в поселке Речной Опаринского района. Волки разорвали кавказскую овчарку, протащив ее будку на 15 метров. Как сообщает «Опаринская…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>30.08.2016</span>
@@ -359,7 +359,7 @@
         <a class="vn-anons-title" href="30_ukrainy-poluchil-25-gody-tyurmy.htm">Кировчанин, воевавший в ДНР на стороне Украины, получил 2,5 годы тюрьмы</a>
         <p class="vn-anons-excerpt">24-летний кировчанин, принимавший участие в вооруженном конфликте на территории Украины, решением Ленинского районного суда был признан виновным в наемничестве. Напомним, по…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>30.08.2016</span>
@@ -368,7 +368,7 @@
         <a class="vn-anons-title" href="30_vyzhil-posle-sxvatki-s-medvedem.htm">Житель Кировской области выжил после схватки с медведем</a>
         <p class="vn-anons-excerpt">Инцидент произошел 28 августа возле поселка Брусничный Верхнекамского района. О нападении медведя на мужчину, который собирал в лесу бруснику, в своем Твиттере сообщил…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>29.08.2016</span>
@@ -377,7 +377,7 @@
         <a class="vn-anons-title" href="29_moshennikam-kotorye-obnalichivali-poddelnye-kupyury.htm">В Кировской области вынесли приговор мошенникам, которые обналичивали поддельные купюры</a>
         <p class="vn-anons-excerpt">Ленинский районный суд города Кирова признал двух жителей региона виновными в покушении на мошенничество. Как было установлено в ходе судебного заседания, в период с 4 по 6 марта…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>29.08.2016</span>
@@ -386,7 +386,7 @@
         <a class="vn-anons-title" href="29_po-razvitiyu-sistemy-livnevoj-kanalizacii.htm">В Кирове разработают программу по развитию системы ливневой канализации</a>
         <p class="vn-anons-excerpt">Администрация города Кирова, похоже, наконец намерена заняться комплексным решением проблемы отсутствия или ненадлежащего состоянием ливневки на улицах областного центра. На…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>29.08.2016</span>
@@ -395,7 +395,7 @@
         <a class="vn-anons-title" href="29_narkodispanseru-za-medosmotry-i-analizy.htm">Медцентр «Верис» задолжал наркодиспансеру за медосмотры и анализы</a>
         <p class="vn-anons-excerpt">Арбитражный суд Кировской области рассмотрел иск Кировского областного наркологического диспансера к лечебно-диагностическому центру «Верис». Последний задолжал областному…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>29.08.2016</span>
@@ -404,7 +404,7 @@
         <a class="vn-anons-title" href="29_izvestnogo-kirovskogo-advokata-olega-yaremko.htm">Была ли случайной смерть? «Это могло быть убийством», — говорят близкие известного кировского адвоката Олега Яремко</a>
         <p class="vn-anons-excerpt">Приводя в качестве основного аргумента довод, что безвременный уход правозащитника именно сейчас был на руку исключительно всем, с кем боролся бывший сотрудник УБОПа. Среди дел…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>29.08.2016</span>
@@ -413,7 +413,7 @@
         <a class="vn-anons-title" href="29_gorodnichev-skonchalsya-vo-vremya-koncerta.htm">Кировский композитор Илья Городничев скончался во время концерта</a>
         <p class="vn-anons-excerpt">В субботу, 27 августа, в Кирове на глазах у зрителей умер известный вятский композитор и исполнитель Илья Городничев. Как сообщил знакомый музыканта, директор торгового дома…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Блоги">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Блоги</span>
           <span>29.08.2016</span>
@@ -422,7 +422,7 @@
         <a class="vn-anons-title" href="29_vyatka-banka-otpravilas-v-peterburg.htm">Вкладчица «Вятка Банка» отправилась в Петербург</a>
         <p class="vn-anons-excerpt">Сегодня вкладчица «Вятка Банка» Вера Александровна Калинина отправилась в культурную столицу России — Санкт-Петербург. Вместе с ней путешествует ее сестра, Валентина…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>29.08.2016</span>
@@ -431,7 +431,7 @@
         <a class="vn-anons-title" href="29_raboty-dengi-i-loterejnye-bilety.htm">В Оричевском районе начальница почты крала с работы деньги и лотерейные билеты</a>
         <p class="vn-anons-excerpt">Оричевский районный суд вынес приговор по уголовному делу в отношении начальницы отделения почтовой связи села Пищалье, жительницы поселка Мирный Татьяны Курбатовой. Он признана…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>29.08.2016</span>
@@ -440,7 +440,7 @@
         <a class="vn-anons-title" href="29_v-vydache-lipovyx-spravok-predprinimatelyam.htm">В Кировской области два ветеринарных врача подозреваются в выдаче «липовых» справок предпринимателям</a>
         <p class="vn-anons-excerpt">В отношении двух ветеринарных врачей Шабалинской участковой ветеринарной лечебницы возбудили уголовное дело по ч.1 ст.292 УК РФ «Служебный подлог». По версии следствия, в феврале…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Блоги">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Блоги</span>
           <span>29.08.2016</span>
@@ -449,7 +449,7 @@
         <a class="vn-anons-title" href="29_razvernulsya-kinoteatr-pod-otkrytym-nebom.htm">Во дворе кинотеатра “Смена” развернулся кинотеатр под открытым небом</a>
         <p class="vn-anons-excerpt">27 августа более 300 зрителей кинотеатра “Смена” стали участниками всероссийской акции “Ночь кино”, которая впервые состоялась не только в нашем городе, но и по всей стране.…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>29.08.2016</span>
@@ -458,7 +458,7 @@
         <a class="vn-anons-title" href="29_pereezd-snova-zakroyut-na-remont.htm">«Горбатый» переезд в Нововятске снова закроют на ремонт</a>
         <p class="vn-anons-excerpt">Очередные работы по капитальному ремонту пути запланированы на перегоне Поздино – Полой в Нововятском районе. В ночь с 30 на 31 августа железнодорожники будут производить работы…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Блоги">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Блоги</span>
           <span>29.08.2016</span>
@@ -467,7 +467,7 @@
         <a class="vn-anons-title" href="29_i-mobilnom-prilozhenii-moj-rostelekom.htm">Абонентам «Ростелекома» доступны онлайн-консультации в Едином личном кабинете и мобильном приложении «Мой Ростелеком»</a>
         <p class="vn-anons-excerpt">«Ростелеком» представляет самый быстродействующий канал поддержки абонентов – онлайн-консультации в Едином личном кабинете (ЕЛК) и мобильном приложении «Мой Ростелеком». Теперь…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>26.08.2016</span>
@@ -476,7 +476,7 @@
         <a class="vn-anons-title" href="26_na-sudebnogo-pristava-pokryvavshego-dolzhnikov.htm">В Кировской области завели уголовное дело на судебного пристава, покрывавшего должников</a>
         <p class="vn-anons-excerpt">В Кировской области продолжают выявляться факты присвоения судебными приставами денежных средств должников. Очередной такой случай вскрыт в отделе судебных приставов по…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>26.08.2016</span>
@@ -485,7 +485,7 @@
         <a class="vn-anons-title" href="26_rezidentami-promparka-v-vyatskix-polyanax.htm">Игорь Васильев встретился с резидентами промпарка в Вятских Полянах</a>
         <p class="vn-anons-excerpt">В пятницу, 26 августа врио губернатора Кировской области Игорь Васильев, находящийся с рабочим визитом в Вятскополянском районе, посетил местный промышленный парк. Напомним…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>26.08.2016</span>
@@ -494,7 +494,7 @@
         <a class="vn-anons-title" href="26_s-izbieniem-shkolnicy-zainteresovali-sledovateli.htm">Видеозаписью с избиением школьницы заинтересовались следователи</a>
         <p class="vn-anons-excerpt">Следственное управление СК РФ по Кировской области проводит проверку по факту размещения в Интернете видео избиения несовершеннолетней девушки. Напомним, инцидент, по некоторым…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Блоги">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Блоги</span>
           <span>26.08.2016</span>
@@ -503,7 +503,7 @@
         <a class="vn-anons-title" href="26_romantikam-o-vozmozhnostyax-interaktivnogo-tv.htm">«Ростелеком» расскажет кировским романтикам о возможностях Интерактивного ТВ</a>
         <p class="vn-anons-excerpt">«Ростелеком» выступит партнером праздничных мероприятий, посвященных «Дням романтики на Вятке», которые пройдут 27 августа на Театральной площади Кирова. Кировчанам в специально…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Блоги">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Блоги</span>
           <span>26.08.2016</span>
@@ -512,7 +512,7 @@
         <a class="vn-anons-title" href="26_s-korporativnoj-kartoj-banka-xlynov.htm">Управляйте бизнесом рационально — с корпоративной картой банка «Хлынов»</a>
         <p class="vn-anons-excerpt">Сокращайте расходы, экономьте время, ведите учет и совершайте безналичные операции. Корпоративная карта банка «Хлынов» — уже хорошо знакомый и востребованный у предпринимателей…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Блоги">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Блоги</span>
           <span>26.08.2016</span>
@@ -521,7 +521,7 @@
         <a class="vn-anons-title" href="26_shkolami-kirovo-chepecka-i-rajona.htm">Компания «УРАЛХИМ» активно сотрудничает со школами Кирово-Чепецка и района</a>
         <p class="vn-anons-excerpt">Накануне нового учебного года заместитель директора филиала «КЧХК» АО «ОХК «УРАЛХИМ» по персоналу, депутат Областного Законодательного собрания Елена Перминова приняла участие в…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>26.08.2016</span>
@@ -530,7 +530,7 @@
         <a class="vn-anons-title" href="26_sobstvennyj-bassejn-i-podarki-nachalstvu.htm">Начальник малмыжского управления «Вятавтодора» тратил деньги предприятия на собственный бассейн и подарки начальству</a>
         <p class="vn-anons-excerpt">Следователи завершили расследование уголовного дела в отношении руководителя Малмыжского дорожного управления КОГП «Вятавтодор», который обвиняется в растрате и присвоении…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Блоги">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Блоги</span>
           <span>26.08.2016</span>
@@ -539,7 +539,7 @@
         <a class="vn-anons-title" href="26_uchebnogo-goda-vruchil-podarki-detyam.htm">«Вятка Банк» в преддверии учебного года вручил подарки детям</a>
         <p class="vn-anons-excerpt">Вчера сотрудники «Вятка Банка» были на приеме у главы Кирово-Чепецкого района Владимира Григорьевича Волокитина и главы администрации Кирово-Чепецкого района Сергея Васильевича…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>26.08.2016</span>
@@ -548,7 +548,7 @@
         <a class="vn-anons-title" href="26_posadit-za-rul-trezvuyu-zhenu.htm">«Ночной патруль»: в Кирове пьяный водитель, ехавший с армянской свадьбы, успел посадить за руль трезвую жену</a>
         <p class="vn-anons-excerpt">Забавный эпизод пришлось наблюдать на днях активистам «Ночного патруля» на улице Ленина, где сотрудниками ДПС была остановлена «Тойота Ленд Крузер». Общественники заметили…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>26.08.2016</span>
@@ -557,7 +557,7 @@
         <a class="vn-anons-title" href="26_na-svetofor-chtoby-sdelat-selfi.htm">На железнодорожной станции в Нововятске подростки залезли на светофор, чтобы сделать селфи</a>
         <p class="vn-anons-excerpt">Инцидент произошел на станции Поздино в четверг, 25 августа около 15 часов. Подростки забрались на светофор, чтобы сделать экстремальное селфи. Как поясняют в пресс-службе…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>26.08.2016</span>
@@ -566,7 +566,7 @@
         <a class="vn-anons-title" href="26_polisy-osago-na-svoi-avtobusy.htm">ОНФ: Автоперевозчики не могут оформить полисы ОСАГО на свои автобусы</a>
         <p class="vn-anons-excerpt">В Кировской области сложилась критическая ситуация со страхованием пассажирского транспорта по ОСАГО. Страховые компании отказываются выдавать полисы ОСАГО перевозчикам, ссылаясь…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>26.08.2016</span>
@@ -575,7 +575,7 @@
         <a class="vn-anons-title" href="26_na-video-zverskoe-izbienie-shkolnicy.htm">В Кирове подростки сняли на видео зверское избиение школьницы</a>
         <p class="vn-anons-excerpt">Инцидент, по некоторым данным, произошел 24 августа на пустыре возле одного из кировских интернатов. В СМИ появилось видео, на котором видно, как одна девушка жестоко избивает…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>25.08.2016</span>
@@ -584,7 +584,7 @@
         <a class="vn-anons-title" href="25_vnov-vvedyon-osobyj-protivopozharnyj-rezhim.htm">В кировских лесах вновь введён особый противопожарный режим</a>
         <p class="vn-anons-excerpt">До 13 сентября в лесах Кировской области вновь действует особый противопожарный режим, подразумевающий временное ограничение на пребывание граждан в лесах и въезд транспортных…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>25.08.2016</span>
@@ -593,7 +593,7 @@
         <a class="vn-anons-title" href="25_kinoteatr-oktyabr-ostanovil-pokaz-filmov.htm">Кинотеатр «Октябрь» остановил показ фильмов</a>
         <p class="vn-anons-excerpt">Кинотеатр «Октябрь» в Кирове временно приостановил кинопоказ на период подготовки к плановому профилактическому ремонту. Как сообщили в администрации города, летний киносезон…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>25.08.2016</span>
@@ -602,7 +602,7 @@
         <a class="vn-anons-title" href="25_sergeya-doronina-soprovozhdaet-letuchij-otryad.htm">Провокаторов заказывали: в поездках по районам Сергея Доронина сопровождает «летучий отряд»</a>
         <p class="vn-anons-excerpt">Некоторые партии, видимо, не веря в свой успех при честных выборах, не стесняясь, используют в избирательной кампании «грязные» технологии. Один из таких приёмов испытал на себе…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>25.08.2016</span>
@@ -611,7 +611,7 @@
         <a class="vn-anons-title" href="25_kotelnyx-otaplivayushhix-socialno-znachimye-obekty.htm">Санчурский суд перед отопительным сезоном остановил работу пяти котельных, отапливающих социально значимые объекты</a>
         <p class="vn-anons-excerpt">Санчурский районный суд привлек местное коммунальное предприятие к административной ответственности, приостановив эксплуатацию котлов в котельных, отапливающих социально значимые…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Блоги">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Блоги</span>
           <span>25.08.2016</span>
@@ -620,7 +620,7 @@
         <a class="vn-anons-title" href="25_kitajskie-vrachi.htm">Китайские врачи</a>
         <p class="vn-anons-excerpt">Рад сообщить, что наш проект с организацией визита в Кировскую область делегации знаменитых китайских врачей, специализирующихся на лечении ДЦП, достиг промежуточного результата.…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>25.08.2016</span>
@@ -629,7 +629,7 @@
         <a class="vn-anons-title" href="25_ustroili-svadbu-v-detskom-sadu.htm">В Малмыжском районе незаконно устроили свадьбу в детском саду</a>
         <p class="vn-anons-excerpt">Инцидент произошел 17 июля в деревне Рожки Малмыжского района. По информации местной прокуратуры, заведующая детского сада «Колосок» разрешила одной из сотрудниц провести в…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Блоги">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Блоги</span>
           <span>25.08.2016</span>
@@ -638,7 +638,7 @@
         <a class="vn-anons-title" href="25_moskovskom-mezhdunarodnom-avtomobilnom-salone-2016.htm">«Хендэ Мотор СНГ» представила Hyundai Creta на Московском международном автомобильном салоне – 2016</a>
         <p class="vn-anons-excerpt">В рамках экспозиции на Московском международном автомобильном салоне 2016 года компания «Хендэ Мотор СНГ» , эксклюзивный импортер и дистрибьютор автомобилей марки Hyundai на…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Блоги">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Блоги</span>
           <span>25.08.2016</span>
@@ -647,7 +647,7 @@
         <a class="vn-anons-title" href="25_rostelekoma-dlya-fanatov-igr-wargaming.htm">Тариф «Игровой» – премиум-предложение «Ростелекома» для фанатов игр Wargaming</a>
         <p class="vn-anons-excerpt">«Ростелеком» в партнерстве с компанией Wargaming расширяет игровые возможности абонентов тарифного плана «Игровой» услуги «Домашний интернет». Теперь к высокоскоростному доступу…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>25.08.2016</span>
@@ -656,7 +656,7 @@
         <a class="vn-anons-title" href="25_beloxolunickij-mashstrojzavod-nachnyot-nabor-special.htm">С сентября Белохолуницкий машстройзавод начнёт набор специалистов</a>
         <p class="vn-anons-excerpt">В среду, 24 августа в ходе рабочего визита в Белохолуницкий район врио губернатора Игорь Васильев посетил площадки местного машиностроительного завода и промышленного парка…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>25.08.2016</span>
@@ -665,7 +665,7 @@
         <a class="vn-anons-title" href="25_novyx-ploshhadej-pri-ego-modernizacii.htm">Быков: Торговцы Центрального рынка получат преимущественное право на аренду новых площадей при его модернизации</a>
         <p class="vn-anons-excerpt">24 августа глава города Кирова Владимир Быков провел очередную встречу с предпринимателями, торгующими на Центральном рынке. Напомним, что в июле текущего года депутаты Кировской…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>25.08.2016</span>
@@ -674,7 +674,7 @@
         <a class="vn-anons-title" href="25_predprinimatelya-belobragina-predstanet-pered-sudom.htm">Предполагаемый пособник в покушении на тульского предпринимателя Белобрагина предстанет перед судом</a>
         <p class="vn-anons-excerpt">Следственное управление СК РФ по Кировской области объявило о завершении расследования уголовного дела в отношении еще одного фигуранта покушения на убийство директора торговой…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>24.08.2016</span>
@@ -683,7 +683,7 @@
         <a class="vn-anons-title" href="24_perekrestkax-v-kirove-otklyuchat-svetofory.htm">На двух оживленных перекрестках в Кирове отключат светофоры</a>
         <p class="vn-anons-excerpt">С 8.00 25 августа по вторую половину дня 26 августа в Кирове не будет работать светофорный объект на перекрестках улиц Ленина и Ломоносова. Как сообщают в мэрии, отключение…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>24.08.2016</span>
@@ -692,7 +692,7 @@
         <a class="vn-anons-title" href="24_zavershilos-stroitelstvo-seti-cifrovogo-televeshhani.htm">В Кировской области завершилось строительство сети цифрового телевещания</a>
         <p class="vn-anons-excerpt">В правительстве Кировской области подвели итоги строительства сети объектов цифрового телевещания в регионе. Как сообщил и.о. министра информационных технологий и связи Александр…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Блоги">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Блоги</span>
           <span>24.08.2016</span>
@@ -701,7 +701,7 @@
         <a class="vn-anons-title" href="24_startoval-turnir-po-dvorovomu-futbolu.htm">В Кирово-Чепецке стартовал турнир по дворовому футболу</a>
         <p class="vn-anons-excerpt">Филиал «КЧХК» АО «ОХК «УРАЛХИМ» поддержал городской турнир по футболу среди дворовых команд «Футбол – в каждый двор!». Мероприятие проводится в рамках проекта «Город молодых» уже…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Блоги">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Блоги</span>
           <span>24.08.2016</span>
@@ -710,7 +710,7 @@
         <a class="vn-anons-title" href="24_vse-li-rady-shkolnomu-zvonku.htm">Все ли рады школьному звонку?</a>
         <p class="vn-anons-excerpt">Не удивлюсь, если после сегодняшнего выступления в меня полетят камни. Не торопитесь… Я очень уважительно отношусь к учителям. Всегда вспоминаю тех, кто внёс хоть какую-то толику…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Блоги">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Блоги</span>
           <span>24.08.2016</span>
@@ -719,7 +719,7 @@
         <a class="vn-anons-title" href="24_let-nazad-v-urzhumskom-uezde.htm">Выборы в Государственную Думу сто лет назад в Уржумском уезде</a>
         <p class="vn-anons-excerpt">В драматические октябрьские дни 1905 года (кто знает историю, знает, что тогда творилось в стране) город Уржум и уезд жили в ожидании крупного события – выборов в первую…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>24.08.2016</span>
@@ -728,7 +728,7 @@
         <a class="vn-anons-title" href="24_i-usilit-rol-administracii-gubernatora.htm">СМИ: Васильев планирует сократить количество зампредов правительства и усилить роль администрации губернатора</a>
         <p class="vn-anons-excerpt">Состоявшаяся 23 августа отставка и.о. зампредов правительства Кировской области Сергея Щерчкова и Алексея Вершинина стала «первой ласточкой» грядущих кадровых перестановок в…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>24.08.2016</span>
@@ -737,7 +737,7 @@
         <a class="vn-anons-title" href="24_na-trasse-vyatka-dvoe-pogibshix.htm">Еще одно смертельное ДТП на трассе «Вятка»: двое погибших</a>
         <p class="vn-anons-excerpt">Автомобильная авария со смертельным исходом произошла в шестом часу вечера 23 августа на автодороге «Вятка». На 281-м километре трассы в Котельничском районе столкнулись…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>24.08.2016</span>
@@ -746,7 +746,7 @@
         <a class="vn-anons-title" href="24_aleksej-vershinin-ushel-v-otstavku.htm">Алексей Вершинин ушел в отставку</a>
         <p class="vn-anons-excerpt">И.о. заместителя председателя правительства Кировской области, министр развития предпринимательства, торговли и внешних связей Алексей Вершинин покинул свой пост. Об этом…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Блоги">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Блоги</span>
           <span>24.08.2016</span>
@@ -755,7 +755,7 @@
         <a class="vn-anons-title" href="24_prodazh-i-obsluzhivaniya-v-cume.htm">«Ростелеком» открыл в Кирове точку продаж и обслуживания в ЦУМе</a>
         <p class="vn-anons-excerpt">«Ростелеком» открыл в Кирове точку продаж и обслуживания, которая находится в одном из самых популярных торговых центрах города – в ЦУМе, на улице Воровского,77. Офис находится…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>24.08.2016</span>
@@ -764,7 +764,7 @@
         <a class="vn-anons-title" href="24_prestarelyx-i-invalidov-v-kirove.htm">Прокуратура потребовала закрыть частный пансионат для престарелых и инвалидов в Кирове</a>
         <p class="vn-anons-excerpt">Прокуратура выявила нарушения при оказании социальных услуг гражданам престарелого возраста и инвалидам в пансионате ООО «ВЯТКА-ПОМОЩНИК-ЛИЗИНГ». Как было установлено, указанная…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>24.08.2016</span>
@@ -773,7 +773,7 @@
         <a class="vn-anons-title" href="24_prestupleniem-nedopusk-kirovchan-na-paralimpiadu.htm">Светлана Медведева назвала преступлением недопуск кировчан на Паралимпиаду</a>
         <p class="vn-anons-excerpt">И.о. министра спорта Кировской области Светлана Медведева назвала преступлением недопуск российской сборной на Паралимпиаду. По ее словам, которые цитирует «Девятка», решение…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>24.08.2016</span>
@@ -782,7 +782,7 @@
         <a class="vn-anons-title" href="24_meste-dtp-v-yuryanskom-rajone.htm">Правоохранительные органы проверят деятельность дорожников, осуществлявших ремонт на месте ДТП в Юрьянском районе</a>
         <p class="vn-anons-excerpt">Прокуратура Кировской области взяла на контроль ход расследования уголовного дела, возбужденного УМВД по факту аварии, произошедшей 22 августа на трассе «Вятка» в районе села…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>24.08.2016</span>
@@ -791,7 +791,7 @@
         <a class="vn-anons-title" href="24_projdut-besplatnye-pokazy-trex-filmov.htm">В День российского кино в Кировской области пройдут бесплатные показы трех фильмов</a>
         <p class="vn-anons-excerpt">27 августа в Кировской области пройдут мероприятия, посвящённые Дню российского кино. Об этом сообщил и.о. министра культуры Андрей Скальный. В частности, в Кирове в этот день с…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>24.08.2016</span>
@@ -800,7 +800,7 @@
         <a class="vn-anons-title" href="24_oblasti-otkroyutsya-dopolnitelnye-ofisy-osago.htm">В Кировской области откроются дополнительные офисы ОСАГО</a>
         <p class="vn-anons-excerpt">Для решения проблем с выдачей полисов ОСАГО в Кировской области откроют дополнительные офисы автострахования и привлекут в регион новые страховые компании. Такие меры предложены…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>23.08.2016</span>
@@ -809,7 +809,7 @@
         <a class="vn-anons-title" href="23_grina-poluchila-pisatelnica-iz-komi.htm">Учрежденную в Кировской области премию имени А. Грина получила писательница из Коми</a>
         <p class="vn-anons-excerpt">Писательница из Сыктывкара Елена Столповская стала победительницей литературной премии имени Александра Грина, учрежденной в Кировской области. Церемония награждения прошла в…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>23.08.2016</span>
@@ -818,7 +818,7 @@
         <a class="vn-anons-title" href="23_medvedev-vypolnil-obyazatelstva-pered-pensionerami.htm">Медведев выполнил обязательства перед пенсионерами</a>
         <p class="vn-anons-excerpt">Единовременные индексационные выплаты помогут пенсионерам компенсировать потери, которые понес их бюджет от роста цен. Об этом заявил во вторник, 23 августа, премьер-министр…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>23.08.2016</span>
@@ -827,7 +827,7 @@
         <a class="vn-anons-title" href="23_2016-goda-upali-na-174.htm">Налоговые поступления бюджета Кировской области за первое полугодие 2016 года упали на 17,4%</a>
         <p class="vn-anons-excerpt">Налоговые поступления бюджета Кировской области за первое полугодие 2016 года упали на 17,4%. Об этом на первом заседании правительства Кировской области сообщила министр…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>23.08.2016</span>
@@ -836,7 +836,7 @@
         <a class="vn-anons-title" href="23_remonta-dorog-vypolnili-na-90.htm">В Кирове план ремонта дорог выполнили на 90%</a>
         <p class="vn-anons-excerpt">Начальник управления благоустройства и транспорта администрации города Кирова Вячеслав Симаков рассказал о ходе работ по ремонту дорог областного центра. «Из 74 тысяч тонн…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>23.08.2016</span>
@@ -845,7 +845,7 @@
         <a class="vn-anons-title" href="23_pyaterochka-zajmutsya-blagoustrojstvom-prilegayushhi.htm">Торговые сети «Магнит» и «Пятерочка» займутся благоустройством прилегающих территорий</a>
         <p class="vn-anons-excerpt">Руководители кировских филиалов торговых сетей «Магнит» и «Пятерочка» взяли на себя обязательства по благоустройству прилегающих к магазинам территорий. Об этом сообщили в…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>23.08.2016</span>
@@ -854,7 +854,7 @@
         <a class="vn-anons-title" href="23_rajone-obratilsya-v-travmatologicheskij-centr.htm">Еще один пострадавший в ДТП в Юрьянском районе обратился в травматологический центр</a>
         <p class="vn-anons-excerpt">Сегодня в Центр травматологии, ортопедии и нейрохирургии обратился еще один пострадавший при столкновении «Газели» и «Форда», произошедшем около полудня 22 августа на трассе…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Блоги">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Блоги</span>
           <span>23.08.2016</span>
@@ -863,7 +863,7 @@
         <a class="vn-anons-title" href="23_u-nas-pishut-nauchnye-trudy.htm">Художник Алексей Исупов в Туркестане. Что же происходило там на самом деле… О том, как у нас пишут «научные труды»…</a>
         <p class="vn-anons-excerpt">Собирая в информацию о полковнике Константине Порфирьевиче Кушакове, который был военным комендантом в городе Вятке до 1915 года и первым заведующим Ташкентской военной школы в…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>23.08.2016</span>
@@ -872,7 +872,7 @@
         <a class="vn-anons-title" href="23_priznakami-otravleniya-gospitalizirovano-7-podrostko.htm">В Кирове с поезда Москва-Владивосток с признаками отравления госпитализировано 7 подростков</a>
         <p class="vn-anons-excerpt">«Вчера вечером с поезда, следовавшего через Киров из Москвы во Владивосток, было высажено 9 детей и двое сопровождающих их взрослых. 7 из 9 детей имели признаки отравления и были…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>23.08.2016</span>
@@ -881,7 +881,7 @@
         <a class="vn-anons-title" href="23_yuryanskom-rajone-vozbuzhdeno-ugolovnoe-delo.htm">По факту смертельного ДТП в Юрьянском районе возбуждено уголовное дело</a>
         <p class="vn-anons-excerpt">По факту крупной автомобильной аварии на трассе «Вятка», в которой 7 человек погибли и еще четверо получили травмы, возбуждено уголовное дело. Как сообщают в УМВД по Кировской…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>23.08.2016</span>
@@ -890,7 +890,7 @@
         <a class="vn-anons-title" href="23_na-affilirovannost-s-kommercheskimi-strukturami.htm">Сотрудников кировской мэрии проверят на аффилированность с коммерческими структурами</a>
         <p class="vn-anons-excerpt">Кировские чиновники помимо декларации о доходах теперь также будут предоставлять сведения о своих близких родственниках и их аффилированости с коммерческими организациями.…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>23.08.2016</span>
@@ -899,7 +899,7 @@
         <a class="vn-anons-title" href="23_glazax-soten-lyudej-sgorela-lesopilka.htm">В Нововятске на глазах сотен людей сгорела лесопилка</a>
         <p class="vn-anons-excerpt">Крупный пожар произошел вечером 22 августа на лесопилке на улице Советской в Нововятском районе города Кирова. Очевидцами ЧП стали сотни людей, многие наблюдая за пламенем…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>23.08.2016</span>
@@ -908,7 +908,7 @@
         <a class="vn-anons-title" href="23_vyatku-mogut-raskrasit-pod-dymku.htm">«Старый» мост через Вятку могут раскрасить «под дымку»</a>
         <p class="vn-anons-excerpt">Клуб маркетологов Кировской области во главе с Алексеем Обжериным выступил с инициативой оформить «под дымку» мост через Вятку и дом №4 по улице Профсоюзной в Кирове. Об этом…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>23.08.2016</span>
@@ -917,7 +917,7 @@
         <a class="vn-anons-title" href="23_dolzhnosti-zampreda-pravitelstva-kirovskoj-oblasti.htm">Сергей Щерчков уволен с должности зампредседателя правительства Кировской области</a>
         <p class="vn-anons-excerpt">Первое заседание регионального правительства под председательством врио губернатора Игоря Васильева, назначенное на 23 августа, началось с известия об увольнении и.о.заместителя…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Блоги">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Блоги</span>
           <span>23.08.2016</span>
@@ -926,7 +926,7 @@
         <a class="vn-anons-title" href="23_zapustil-oblachnyj-produkt-virtualnoe-xranilishhe.htm">«Ростелеком» запустил облачный продукт «Виртуальное хранилище»</a>
         <p class="vn-anons-excerpt">«Ростелеком» расширил линейку облачных продуктов, запустив новый сервис «Виртуальное хранилище». Он позволяет клиентам за несколько минут развернуть облачное хранилище больших…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>22.08.2016</span>
@@ -935,7 +935,7 @@
         <a class="vn-anons-title" href="22_kirovskim-chinovnikam-bolshe-xodit-peshkom.htm">Врио губернатора Игорь Васильев рекомендовал кировским чиновникам больше ходить пешком</a>
         <p class="vn-anons-excerpt">Кировским руководителям надо больше ходить пешком. Такую рекомендацию врио главы региона Игорь Васильев дал на сегодняшнем заседании группы общественного контроля за ремонтом…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>22.08.2016</span>
@@ -944,7 +944,7 @@
         <a class="vn-anons-title" href="22_na-trasse-v-yuryanskom-rajone.htm">Следственное управление инициировало проверку по факту перевозки пассажиров, погибших в крупном ДТП на трассе в Юрьянском районе</a>
         <p class="vn-anons-excerpt">Следственными органами Следственного комитета Российской Федерации по Кировской области проводится проверка по факту оказания услуг, не отвечающих требованиям безопасности во…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>22.08.2016</span>
@@ -953,7 +953,7 @@
         <a class="vn-anons-title" href="22_nikity-belyx-do-24-dekabrya.htm">Московский суд продлил арест Никиты Белых до 24 декабря</a>
         <p class="vn-anons-excerpt">Экс-губернатор Кировской области Белых останется под арестом до 24 декабря. Об этом сообщило агентство ТАСС. Следователь в ходе заседания заявил, что оснований для изменения или…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Блоги">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Блоги</span>
           <span>22.08.2016</span>
@@ -962,7 +962,7 @@
         <a class="vn-anons-title" href="22_v-deputaty-ozs-i-rajdumu.htm">В с. Ошлань прошла встреча жителей в кандидатами в депутаты ОЗС и РайДуму</a>
         <p class="vn-anons-excerpt">В селе Ошлань 22 августа 2016 года прошла встреча с кандидатами в депутаты ОЗС и Богородскую районную Думу. Встреча проходила в форме диалога. Перед собравшимися жителями села…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>22.08.2016</span>
@@ -971,7 +971,7 @@
         <a class="vn-anons-title" href="22_chislo-pogibshix-uvelichilos-do-semi.htm">Пассажир Форда, попавшего сегодня в ДТП в Юрьянском районе, скончался в больнице. Число погибших увеличилось до семи</a>
         <p class="vn-anons-excerpt">Количество пострадавших в крупном ДТП, произошедшем сегодня на трассе в Юрьянском районе выросло до семи. Несколько минут тому назад в больнице скончался еще один из пассажиров…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>22.08.2016</span>
@@ -980,7 +980,7 @@
         <a class="vn-anons-title" href="22_olimpiady-v-rio-de-zhanejro.htm">Победители конкурса «Олимпийский бег-2016» вернулись с летней Олимпиады в Рио-де-Жанейро</a>
         <p class="vn-anons-excerpt">Сегодня в Киров вернулись победители соревнований «Олимпийский бег-2016», которые побывали на Олимпиаде в Рио-де-Жанейро. Конкурс «Олимпийский бег — 2016″проводился в Кировской…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>22.08.2016</span>
@@ -989,7 +989,7 @@
         <a class="vn-anons-title" href="22_sredi-pogibshix-passazhiry-stolknuvshixsya-avtomobil.htm">В Юрьянском районе в крупном ДТП погибло 6 человек. Среди погибших пассажиры столкнувшихся автомобилей</a>
         <p class="vn-anons-excerpt">«Крупное ДТП произошло сегодня на трассе в Юрьянском районе, в результате которого погибло 6 человек и 4 пострадало. Это пассажиры автомобилей. Детей среди них нет», — сообщил…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>22.08.2016</span>
@@ -998,7 +998,7 @@
         <a class="vn-anons-title" href="22_prevrashhena-v-svalku-spilennyx-derevev.htm">Небереженого Бог бережет: территория бывшей детской колонии в Порошино превращена в свалку спиленных деревьев</a>
         <p class="vn-anons-excerpt">От единственной преднамеренно или случайно брошенной спички или окурка весело полыхнут горы высохших стволов и ветвей, загораживающих небо. И пойдет гулять огонь по поселку. …В…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>22.08.2016</span>
@@ -1007,7 +1007,7 @@
         <a class="vn-anons-title" href="22_v-kotoryx-postradalo-17-chelovek.htm">За минувшую пятницу и выходные в Кировской области произошло 11 ДТП, в которых пострадало 17 человек</a>
         <p class="vn-anons-excerpt">С 19 по 21 августа 2016 года на улицы и дороги областного центра были выведены дополнительные наряды ДПС. Основное внимание было уделено соблюдению водителями транспортных…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>22.08.2016</span>
@@ -1016,7 +1016,7 @@
         <a class="vn-anons-title" href="22_municipalnoj-slobodskoj-sportshkoly-ally-kasyanovoj.htm">Кто тут идет не с нами? Директор муниципальной Слободской спортшколы обратилась в суд о восстановлении на работе</a>
         <p class="vn-anons-excerpt">Уволенной 11 июля по решению собственника — администрации районного центра — в связи с «прекращением трудового договора». Что через неделю было опротестовано межрайонной…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>22.08.2016</span>
@@ -1025,7 +1025,7 @@
         <a class="vn-anons-title" href="22_bolshaya-pobeda-malenkix-kreditorov.htm">«Маленькие» кредиторы ЗАО «Треста «Ямалстройгаз-добыча» одержали большую победу</a>
         <p class="vn-anons-excerpt">15 августа Первомайский районный суд удовлетворил жалобу кредиторов ЗАО «Треста «Ямалстройгаз- добыча». Признав незаконными действия следователя СУ УМВД Татьяны Тимкиной…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>22.08.2016</span>
@@ -1034,7 +1034,7 @@
         <a class="vn-anons-title" href="22_stala-pamyatnikom-zhivoj-prirody-rossii.htm">Липа из родового гнезда Васнецовых стала памятником живой природы России</a>
         <p class="vn-anons-excerpt">Липа священнослужителей Васнецовых, растущая в селе Ошеть Сунского района, внесена в Национальный реестр старовозрастных деревьев России. Такое решение приняла сертификационная…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>22.08.2016</span>
@@ -1043,7 +1043,7 @@
         <a class="vn-anons-title" href="22_90-ot-obshhego-chisla-shkol.htm">За 10 дней до начала учебного периода в Кирове проверено 90% от общего числа школ</a>
         <p class="vn-anons-excerpt">Роспотребнадзор принял 90% школ города Кирова, — сообщили в пресс-службе городской администрации. Всего на подготовку кировских школ к новому учебному году из муниципального…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>22.08.2016</span>
@@ -1052,7 +1052,7 @@
         <a class="vn-anons-title" href="22_vygodoj-do-350-000-rublej.htm">Новостройки с выгодой до 350 000 рублей</a>
         <p class="vn-anons-excerpt">Новое предложение на жилье в поселках «Метроград» и «Ёлки-Park» от застройщика «Железно» Жилье должно быть современным, а его покупка — выгодной! Именно такого правила…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>22.08.2016</span>
@@ -1061,7 +1061,7 @@
         <a class="vn-anons-title" href="22_konkursa-sochinenij-otdyxayut-v-arteke.htm">Кировские школьники — победители конкурса сочинений отдыхают в «Артеке»</a>
         <p class="vn-anons-excerpt">9 августа в детский лагерь «Артек» отправилась первая группа школьников — победителей конкурса сочинений о героях Великой Отечественной войны. Напомним, что конкурс сочинений…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>22.08.2016</span>
@@ -1070,7 +1070,7 @@
         <a class="vn-anons-title" href="22_cvetushhij-gorod-blagodarya-soznatelnym-biznesmenam.htm">Киров — цветущий город благодаря сознательным бизнесменам</a>
         <p class="vn-anons-excerpt">Администрация Кирова похвалила бизнес за благоустройство городского ландшафта В Кирове социально-ориентированный бизнес становится трендом. Бизнесмены научились не только вести…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Блоги">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Блоги</span>
           <span>20.08.2016</span>
@@ -1079,7 +1079,7 @@
         <a class="vn-anons-title" href="20_so-spinningom-napereves-rybolovnyj-sport.htm">Со спиннингом наперевес Рыболовный спорт</a>
         <p class="vn-anons-excerpt">В ближайшую субботу, 20 августа, на пруду в Белой Холунице пройдет 16-тый чемпионат области по спортивной ловле рыбы на спиннинг с лодки. В нем может принять участие любой…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Блоги">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Блоги</span>
           <span>19.08.2016</span>
@@ -1088,7 +1088,7 @@
         <a class="vn-anons-title" href="19_specnaz-mchs-zazhigaet-na-grinlandii.htm">Спецназ МЧС зажигает на «Гринландии»</a>
         <p class="vn-anons-excerpt">Ежегодно кировские спасатели обеспечивают безопасность гостей и участников Всероссийского фестиваля авторской песни «Гринландия». Они не только контролируют соблюдение…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Блоги">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Блоги</span>
           <span>19.08.2016</span>
@@ -1097,7 +1097,7 @@
         <a class="vn-anons-title" href="19_piter-za-schet-vyatka-banka.htm">В Питер за счет «Вятка Банка»</a>
         <p class="vn-anons-excerpt">На прошлой неделе вкладчица «Вятка Банка» из Кирова Вера Александровна Калинина выиграла путевку в Санкт-Петербург. Для нее такой приз стал неожиданностью: «Я в очередной раз…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>19.08.2016</span>
@@ -1106,7 +1106,7 @@
         <a class="vn-anons-title" href="19_svalke-nashli-10-trupov-ovec.htm">На кирово-чепецкой свалке нашли 10 трупов овец</a>
         <p class="vn-anons-excerpt">В конце июля в государственную ветеринарную службу поступило сообщение о том, что на полигоне ТБО одного из поселений Кирово-Чепецкого района валяются трупы овец. Выехав на…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>19.08.2016</span>
@@ -1115,7 +1115,7 @@
         <a class="vn-anons-title" href="19_v-zhestokom-obrashhenii-s-detmi-2.htm">Следователи проверят воспитателя, подозреваемую в жестоком обращении с детьми</a>
         <p class="vn-anons-excerpt">Прокуратура Нововятского района инициировала доследственную проверку в отношении воспитателя детского сада №220 «Звездочка» по факту ненадлежащего исполнения ею своих…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>19.08.2016</span>
@@ -1124,7 +1124,7 @@
         <a class="vn-anons-title" href="19_kirove-prodolzhaet-rabotat-svetovaya-vystavka.htm">В Кирове продолжает работать световая выставка</a>
         <p class="vn-anons-excerpt">Голография, как основа множества направлений оптоинформатики (науки о создании систем искусственного интеллекта и оптических компьютеров) представлена в Краеведческом музее на…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>19.08.2016</span>
@@ -1133,7 +1133,7 @@
         <a class="vn-anons-title" href="19_interesa-k-mnp-v-kirove.htm">«МегаФон» фиксирует летний бум интереса к MNP в Кирове</a>
         <p class="vn-anons-excerpt">Кировчане стали чаще пользоваться услугой MNP – менять оператора связи с сохранением текущего номера телефона. Возросшая популярность к данному сервису зафиксирована в летний…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>19.08.2016</span>
@@ -1142,7 +1142,7 @@
         <a class="vn-anons-title" href="19_rajonu-vremenno-lishen-voditelskix-prav.htm">Кандидатские полки: зам главы теруправления по Нововятскому району временно лишен водительских прав</a>
         <p class="vn-anons-excerpt">2 августа зам главы теруправления по Нововятскому району Владимир Мышкин лишен водительских прав на полтора года с месяцем Вердикт, как сообщили газете судейские источники, пока…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Блоги">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Блоги</span>
           <span>19.08.2016</span>
@@ -1151,7 +1151,7 @@
         <a class="vn-anons-title" href="19_vyatka-banke-ot-15-godovyx.htm">Ставки по кредитам в «Вятка Банке» от 15% годовых!</a>
         <p class="vn-anons-excerpt">Часто возникает ситуация, когда купить какую-то вещь нужно «здесь и сейчас», а денег нет. Кредитная карта «Вятка Банк» – это ваш «запасной» кошелек, который поможет покрыть…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>19.08.2016</span>
@@ -1160,7 +1160,7 @@
         <a class="vn-anons-title" href="19_antona-russkix-vedetsya-procedura-bankrotstva.htm">В отношении Антона Русских ведется процедура банкротства</a>
         <p class="vn-anons-excerpt">С заявлением о признании Антона Русских банкротом в Арбитражный суд Кировской области обратилось публичное акционерное общество «Норвик Банк». «Хозяин» ТЦ «Европейский» задолжал…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>19.08.2016</span>
@@ -1169,7 +1169,7 @@
         <a class="vn-anons-title" href="19_likvidaciyu-ocheredej-za-polisami-osago.htm">Игорь Васильев дал страховщикам неделю на ликвидацию очередей за полисами ОСАГО</a>
         <p class="vn-anons-excerpt">Врио губернатора Игорь Васильев 18 августа провёл совещание с руководителями страховых компаний. Ключевой темой встречи стали проблемы кировчан с получением полиса ОСАГО. Глава…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Блоги">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Блоги</span>
           <span>19.08.2016</span>
@@ -1178,7 +1178,7 @@
         <a class="vn-anons-title" href="19_nevkusnye-mandaty.htm">«Невкусные» мандаты</a>
         <p class="vn-anons-excerpt">18 сентября в Кировской области состоятся самые масштабные в истории нашего края выборы. Будут избираться депутаты Госдумы, областного Заксобрания, районных и поселковых дум.…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>19.08.2016</span>
@@ -1187,7 +1187,7 @@
         <a class="vn-anons-title" href="19_dengi-na-remont-svoej-infiniti.htm">Багир Шарифов стребовал деньги на ремонт своей «Инфинити»</a>
         <p class="vn-anons-excerpt">От значительно заниженных выплат страховщиков по ОСАГО страдают не только простые кировчане, но и предприятия. В Арбитражный суд Кировской области обратилось кировское ООО…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>19.08.2016</span>
@@ -1196,7 +1196,7 @@
         <a class="vn-anons-title" href="19_v-gody-pervoj-mirovoj-vojny.htm">В Кирове открыли памятник павшим и умершим от ран в годы Первой мировой войны</a>
         <p class="vn-anons-excerpt">В четверг, 18 августа в Кирове был торжественно открыт памятник «Сестре милосердия», установленный в память о павшихм и умершим от ран в годы Первой мировой войны. В церемонии…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>19.08.2016</span>
@@ -1205,7 +1205,7 @@
         <a class="vn-anons-title" href="19_otkroetsya-patrioticheskij-centr-dlya-podrostkov.htm">В Кирове откроется патриотический центр для подростков</a>
         <p class="vn-anons-excerpt">Для реализации задуманного авторам проекта удалось получить гранд на всероссийском форуме «Таврида» Казачий военно-патриотический центр «Патриотами не рождаются» откроет свои…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>19.08.2016</span>
@@ -1214,7 +1214,7 @@
         <a class="vn-anons-title" href="19_iz-gonki-v-deputaty-zaksobraniya.htm">Сокрытие и неуказание — понятия несовместимые: Дубравин окончательно выбыл из гонки в депутаты Заксобрания</a>
         <p class="vn-anons-excerpt">17 августа Областной суд отказал действующему пока депутату ЗакСа признать недействительным постановление Избиркома Кировской области о снятии его с регистрации кандидатом…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>18.08.2016</span>
@@ -1223,7 +1223,7 @@
         <a class="vn-anons-title" href="18_policejskomu-poluchil-25-tysyach-shtrafa.htm">Кировчанин за попытку дать взятку полицейскому получил 25 тысяч штрафа</a>
         <p class="vn-anons-excerpt">Ленинский районный суд города Кирова вынес обвинительный приговор в отношении жителя Кирова, который пытался дать взятку сотруднику полиции. Инцидент произошел в марте текущего…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>18.08.2016</span>
@@ -1232,7 +1232,7 @@
         <a class="vn-anons-title" href="18_rabotu-byvshix-chinovnikov-gorodskoj-administracii.htm">В Слободском директора торговой компании оштрафовали за прием на работу бывших чиновников городской администрации</a>
         <p class="vn-anons-excerpt">Слободской межрайонной прокуратурой пресечено нарушение антикоррупционного законодательства. Как сообщили в надзорном ведомстве, проверкой было установлено, что директор торговой…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>18.08.2016</span>
@@ -1241,7 +1241,7 @@
         <a class="vn-anons-title" href="18_u-cuma-ustanovyat-novyj-pavilon.htm">На остановке у ЦУМа установят новый павильон</a>
         <p class="vn-anons-excerpt">Новый остановочный павильо, планируют установить в ближайшие выходные около ЦУМа. Как сообщают в администрации города, помимо оборудования самого павильона, руководство ЦУМа…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>18.08.2016</span>
@@ -1250,7 +1250,7 @@
         <a class="vn-anons-title" href="18_vasilev-posetil-kirovskoe-mashinostroitelnoe-predpri.htm">Игорь Васильев посетил Кировское машиностроительное предприятие</a>
         <p class="vn-anons-excerpt">В четверг, 18 августа врио губернатора Игорь Васильев посетил «Кировское машиностроительное предприятие», которое входит в концерн ВКО «Алмаз-Антей».Глава региона осмотрел…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Блоги">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Блоги</span>
           <span>18.08.2016</span>
@@ -1259,7 +1259,7 @@
         <a class="vn-anons-title" href="18_rossijskix-bankov-po-rentabelnosti-aktivov.htm">Банк «Хлынов» вошел в ТОП-50 российских банков по рентабельности активов</a>
         <p class="vn-anons-excerpt">И стал единственным кировским региональным банком, разделившим первую 50-ку с крупнейшими кредитными учреждениями России. Рейтинг крупнейших банков по рентабельности за первое…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>18.08.2016</span>
@@ -1268,7 +1268,7 @@
         <a class="vn-anons-title" href="18_remont-dorog-v-kirovskoj-oblasti.htm">ОНФ проанализировал более 150 контрактов на ремонт дорог в Кировской области</a>
         <p class="vn-anons-excerpt">Эта работа была проведена в рамках региональной рабочей группы по контролю за качеством ремонта дорожного покрытия, членом которой недавно стал врио губернатора Игорь Васильев.…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>18.08.2016</span>
@@ -1277,7 +1277,7 @@
         <a class="vn-anons-title" href="18_tom-chto-bezalkogolnoe-pivo-nenastoyashhee.htm">7 фактов о пиве — «Вятич. Безалкогольное» Давно пора положить конец мифам о том, что безалкогольное пиво ненастоящее.</a>
         <p class="vn-anons-excerpt">1. Безалкогольное пиво отличается от алкогольного более сложным процессом производства. При этом оно делается по идентичной технологии и его состав полностью повторяет состав…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Блоги">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Блоги</span>
           <span>18.08.2016</span>
@@ -1286,7 +1286,7 @@
         <a class="vn-anons-title" href="18_proverok-sudov-svalka-na-meste.htm">Один в поле Першин. Прошел год контроля, предписаний, проверок, судов — свалка на месте</a>
         <p class="vn-anons-excerpt">Хуже того, афанасьевский предприниматель пытался в пожароопасный период сжечь следы своего непотребства. «Проведено обследование в Афанасьевском районе земельных участков…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>18.08.2016</span>
@@ -1295,7 +1295,7 @@
         <a class="vn-anons-title" href="18_magazina-na-50-tys-rublej.htm">В Кирове мошенники обманули заведующую обувного магазина на 50 тыс рублей</a>
         <p class="vn-anons-excerpt">В УМВД России по городу Кирову обратилась 33-летняя заведующая одного из кировских обувных магазинов. Женщина рассказала, что ей позвонил неизвестный, который представился…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>18.08.2016</span>
@@ -1304,7 +1304,7 @@
         <a class="vn-anons-title" href="18_udobreniya-stanut-dostupny-vyatskim-sadovodam.htm">Чепецкие удобрения станут доступны вятским садоводам</a>
         <p class="vn-anons-excerpt">«Завод минеральных удобрений Кирово-Чепецкого химического комбината» является одним из крупнейших налогоплательщиков Кировской области и одним из крупнейших предприятий по…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>18.08.2016</span>
@@ -1313,7 +1313,7 @@
         <a class="vn-anons-title" href="18_nikity-belyx-na-chetyre-mesyaca.htm">Следствие попросило продлить арест Никиты Белых на четыре месяца</a>
         <p class="vn-anons-excerpt">Следствие попросило продлить срок ареста бывшему губернатору Кировской области Никите Белых до 24 декабря. Соответствующее ходатайство поступило в суд, сообщила РБК…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Блоги">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Блоги</span>
           <span>17.08.2016</span>
@@ -1322,7 +1322,7 @@
         <a class="vn-anons-title" href="17_vse-krasavcy-molodye.htm">Все красавцы молодые</a>
         <p class="vn-anons-excerpt">Черногория — страна очень красивых и гордых людей, Для которых слова: «я — черногорец» или «я — черногорка» — не пустой звук. Услышав такое первый раз от молодой женщины…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Блоги">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Блоги</span>
           <span>17.08.2016</span>
@@ -1331,7 +1331,7 @@
         <a class="vn-anons-title" href="17_druzhba-v-kino-za-90.htm">Бархатный сезон в кинотеатре Дружба»: в кино за 90 рублей !</a>
         <p class="vn-anons-excerpt">С 8 августа по 30 сентября действуют горящие цены. Студентам, пенсионерам и школьникам до 12 лет стоимость билета на любой фильм всего 90 рублей. 1. Акция действует на любые…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>17.08.2016</span>
@@ -1340,7 +1340,7 @@
         <a class="vn-anons-title" href="17_ulichila-prorektora-medakademii-v-korrupcii.htm">ФСБ уличила проректора медакадемии в коррупции</a>
         <p class="vn-anons-excerpt">Сотрудники УФСБ России по Кировской области совместно с областной прокуратурой выявили факты коррупционной деятельности со стороны руководства Кировской государственной…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>17.08.2016</span>
@@ -1349,7 +1349,7 @@
         <a class="vn-anons-title" href="17_selskuyu-shkolu-podselyayut-nochnoj-klub.htm">В Кировской области в сельскую школу «подселяют» ночной клуб</a>
         <p class="vn-anons-excerpt">В селе Сырьяны Белохолуницкого района в рамках оптимизации и экономии бюджета решили совместить школу с ночным клубом. Как сообщает L!FE, по проекту администрации, в здании…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Народные новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Народные новости</span>
           <span>17.08.2016</span>
@@ -1358,7 +1358,7 @@
         <a class="vn-anons-title" href="17_magazin-svetofor-narushaet-prava-pokupatelej.htm">Магазин «Светофор» нарушает права покупателей?</a>
         <p class="vn-anons-excerpt">Вот такие таблички появились в магазинах «Светофор» в Кирове и Котельниче . Оказывается, всех, кто хочет сделать покупку менее 300 рублей, здесь больше не жалуют. Ау, прокуратура…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>17.08.2016</span>
@@ -1367,7 +1367,7 @@
         <a class="vn-anons-title" href="17_v-zhestokom-obrashhenii-s-detmi.htm">В Нововятске воспитателя детского сада обвинили в жестоком обращении с детьми</a>
         <p class="vn-anons-excerpt">Родители воспитанников детского сада №220 «Звездочка» в Нововятском районе подали коллективное заявление в прокуратуру, в котором обвинили одну из воспитательниц в жестоком…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>17.08.2016</span>
@@ -1376,7 +1376,7 @@
         <a class="vn-anons-title" href="17_zakryli-dlya-kupaniya-gorodskoj-plyazh.htm">В Кирове закрыли для купания городской пляж</a>
         <p class="vn-anons-excerpt">Несмотря на сохранение жаркой погоды, муниципальные службы закончили работу на городском пляже областного центра. Работники «Дирекции зеленого хозяйства», которая обеспечивала…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>17.08.2016</span>
@@ -1385,7 +1385,7 @@
         <a class="vn-anons-title" href="17_novovyatskij-pereezd-zakroyut-na-remont.htm">Нововятский переезд закроют на ремонт</a>
         <p class="vn-anons-excerpt">Кировские железнодорожники в ночь с 18 на 19 августа проведут капитальный ремонт железнодорожного переезда 970 км на перегоне Поздино — Полой в Нововятском районе города Кирова.…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>17.08.2016</span>
@@ -1394,7 +1394,7 @@
         <a class="vn-anons-title" href="17_22-novye-mashiny-skoroj-pomoshhi.htm">В Кировскую область поступят 22 новые машины скорой помощи</a>
         <p class="vn-anons-excerpt">Как сообщили в областном министерстве здравоохранения, это будет 21 автомобиль класса В (полноприводный «УАЗ») и один автомобиль класса С (реанимобиль «Ford» с полной…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>17.08.2016</span>
@@ -1403,7 +1403,7 @@
         <a class="vn-anons-title" href="17_dolzhnosti-gubernatora-i-predsedatelya-pravitelstva.htm">В Кировской области могут разделить должности губернатора и председателя правительства</a>
         <p class="vn-anons-excerpt">Врио губернатора Игорь Васильев планирует изменить структуру исполнительной власти: разделить должности губернатора и председателя правительства области, которые в настоящее…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Блоги">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Блоги</span>
           <span>16.08.2016</span>
@@ -1412,7 +1412,7 @@
         <a class="vn-anons-title" href="16_na-obnovlennyj-edinyj-lichnyj-kabinet.htm">«Ростелеком» перешел на обновленный Единый личный кабинет</a>
         <p class="vn-anons-excerpt">«Ростелеком» завершил модернизацию Единого личного кабинета (ЕЛК), которая была разработана после глубинного изучения предпочтений пользователей. Обновленная версия доступна на…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>16.08.2016</span>
@@ -1421,7 +1421,7 @@
         <a class="vn-anons-title" href="16_sluxi-o-svoej-otstavke-prezhdevremennymi.htm">Не спеши ты нас хоронить: Сергей Щерчков назвал слухи о своей отставке преждевременными</a>
         <p class="vn-anons-excerpt">«Что за бред»! — сказал зампредседателя правительства Кировской области Сергей Щерчков, отвечая на вопрос о своем уходе — Никакого заявления я не писал и не собираюсь этого…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>16.08.2016</span>
@@ -1430,7 +1430,7 @@
         <a class="vn-anons-title" href="16_pri-envd-pravo-ili-obyazannost.htm">Выдача бланков строгой отчетности при ЕНВД: право или обязанность</a>
         <p class="vn-anons-excerpt">21 июня 2016 в «Вятском наблюдателе» опубликована статья с громким заголовком: «Левая не ведает, что сотворила правая? Налоговая служба, отрицая Федеральный закон, привлекает к…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>16.08.2016</span>
@@ -1439,7 +1439,7 @@
         <a class="vn-anons-title" href="16_i-rajonnom-centre-snyato-obvinenie.htm">Первый пошел: с одного из «террористов», намеревавшихся в январе-феврале взорвать несколько зданий, снято обвинение</a>
         <p class="vn-anons-excerpt">К сожалению, редакции не удалось уточнить, действительно ли Валерий Кожихов, задержанный УФСБ в начале нынешнего года, как сообщила его супруга, оправдан судом за отсутствием…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>16.08.2016</span>
@@ -1448,7 +1448,7 @@
         <a class="vn-anons-title" href="16_ishhut-milliardy-poteryannye-pri-bankrotstve.htm">Полмиллиарда — туда, полмиллиарда — сюда: Кредиторы и ЭКС- владелец ЗАО «Трест «Ямалстройгаздобыча» ищут миллиарды, потерянные при банкротстве</a>
         <p class="vn-anons-excerpt">9 августа в Арбитражном суде состоялось предварительное заседание по рассмотрению жалобы одного из кредиторов ЗАО «ЯСГД» — ООО «Спецсервис», представляющего в том числе и…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>16.08.2016</span>
@@ -1457,7 +1457,7 @@
         <a class="vn-anons-title" href="16_vzyskala-peni-za-proekt-dorogi.htm">Администрация Уржумского района взыскала пени за проект дороги</a>
         <p class="vn-anons-excerpt">Администрация Уржумского муниципального района обратилась в Арбитражный суд Кировской области, желая взыскать долг и пени с казанского ООО «Проектно-Конструкторское Бюро «Барс».…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>16.08.2016</span>
@@ -1466,7 +1466,7 @@
         <a class="vn-anons-title" href="16_apteka-xranila-lekarstva-s-narusheniyami.htm">Фаленская аптека хранила лекарства с нарушениями</a>
         <p class="vn-anons-excerpt">Мы часто пишем о выявляемых проверяющими органами нарушениях в различных торговых точках. Плачевно, когда антисанитария творится в продуктовых магазинах, но еще более плачевны…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>16.08.2016</span>
@@ -1475,7 +1475,7 @@
         <a class="vn-anons-title" href="16_igoryu-vasilevu-bolee-500-pisem.htm">Кировчане написали Игорю Васильеву более 500 писем</a>
         <p class="vn-anons-excerpt">Ежедневно на личную почту врио губернатора через сайт правительства Кировской области поступают порядка 100 обращений Напомним, поручение о создании раздела «Письмо главе…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Народные новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Народные новости</span>
           <span>16.08.2016</span>
@@ -1484,7 +1484,7 @@
         <a class="vn-anons-title" href="16_sobaki-layut-karavan-idet.htm">Собаки лают, Караван идет !!!</a>
         <p class="vn-anons-excerpt">12 августа Совет атаманов Вятской региональной казачьей общественной организации обсудил статью Вятского лже-генерала, якобы (не зарегистрированного по минюсту) Уральского…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Блоги">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Блоги</span>
           <span>16.08.2016</span>
@@ -1493,7 +1493,7 @@
         <a class="vn-anons-title" href="16_shkolnyx-prinadlezhnostej-k-1-sentyabrya.htm">Объявлен благотворительный сбор школьных принадлежностей к 1 сентября</a>
         <p class="vn-anons-excerpt">Дорогие друзья! Не успеем оглянуться, наступит сентябрь! Начнется новый учебный год. Самое время сейчас задуматься о сборах в школу, чтоб собрать всё необходимое заранее и не…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Блоги">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Блоги</span>
           <span>16.08.2016</span>
@@ -1502,7 +1502,7 @@
         <a class="vn-anons-title" href="16_workout-pri-podderzhke-tsk-motor.htm">Соревнования по WORKOUT при поддержке ТСК Мотор</a>
         <p class="vn-anons-excerpt">В Кирове прошли региональные соревнования по Workout Battle. 14 августа на спортивной площадке на набережной Грина состоялись увлекательные соревнования по Workout в категории…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>16.08.2016</span>
@@ -1511,7 +1511,7 @@
         <a class="vn-anons-title" href="16_zhenshhinu-nechayanno-ubil-ee-sozhitelya.htm">Житель Даровского района, заступившись за женщину, нечаянно убил ее сожителя</a>
         <p class="vn-anons-excerpt">Стала известна судьба жителя села Красное Даровского района, 40-летнего Игоря Гаврилова, который с 24 июля числился пропавшим без вести. По версии следствия, он был убит…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>16.08.2016</span>
@@ -1520,7 +1520,7 @@
         <a class="vn-anons-title" href="16_v-kirove-perekroyut-ulicu-svobody.htm">В Кирове перекроют улицу Свободы</a>
         <p class="vn-anons-excerpt">В период с 8.00 17 августа до 00.00 29 августа в Кирове в районе дома №138 по улице Свободы будет прекращено движение всех видов автотранспорта. Как пояснили в администрации…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>16.08.2016</span>
@@ -1529,7 +1529,7 @@
         <a class="vn-anons-title" href="16_kirovskoj-oblasti-porezali-lico-benzopiloj.htm">Жителю Кировской области порезали лицо бензопилой</a>
         <p class="vn-anons-excerpt">ЧП произошло около полуночи 14 августа в селе Николаево Фаленского района. Как сообщают в УМВД по Кировской области, между работниками предприятия, занимающегося производством…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>16.08.2016</span>
@@ -1538,7 +1538,7 @@
         <a class="vn-anons-title" href="16_zaregistrirovali-na-vyborax-v-ozs.htm">Списки «РОТ Фронта» и «Патриотов России» не зарегистрировали на выборах в ОЗС</a>
         <p class="vn-anons-excerpt">Две политические партии – «Российский Объединенный Трудовой Фронт» и «Патриоты России» — сошли с дистанции на выборах в Законодательное собрание Кировской области. Региональный…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>16.08.2016</span>
@@ -1547,7 +1547,7 @@
         <a class="vn-anons-title" href="16_nachnetsya-remont-dorogi-kirov-russkoe.htm">На этой неделе начнется ремонт дороги Киров-Русское</a>
         <p class="vn-anons-excerpt">В управлении благоустройства и транспорта городской администрации рассказали о ходе работ по ремонту дорог областного центра. «В минувшие выходные ремонтные работы шли на улице…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Блоги">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Блоги</span>
           <span>15.08.2016</span>
@@ -1556,7 +1556,7 @@
         <a class="vn-anons-title" href="15_pervyj-vtoroj-den.htm">Первый второй день</a>
         <p class="vn-anons-excerpt">Утро второго дня в Черногории началось с суеты. Маруська требовала горшок, компотику, на пляж, рвалась между желаниями рассказать про свинку Пеппу и показать домик Маши и…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Блоги">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Блоги</span>
           <span>15.08.2016</span>
@@ -1565,7 +1565,7 @@
         <a class="vn-anons-title" href="15_sankt-peterburg-ot-vyatka-banka.htm">Кировчанка выиграла путевку в Санкт-Петербург от «Вятка Банка»</a>
         <p class="vn-anons-excerpt">В пятницу 12 августа определились 112 победителей среди вкладчиков «Вятка Банка», которые участвовали в акции «Откройте вклад – выиграйте загородный дом!». Счастливчиков выбирали…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>15.08.2016</span>
@@ -1574,7 +1574,7 @@
         <a class="vn-anons-title" href="15_doronina-otkryli-pamyatnik-nikolayu-polyakovu.htm">В Кирово-Чепецке по инициативе депутата Госдумы Сергея Доронина открыли памятник Николаю Полякову</a>
         <p class="vn-anons-excerpt">Плиту из чёрного гранита установили на могиле прославленного хоккеиста и тренера на кладбище в бывшей деревне Злобино. На ней высечены даты жизни спортсмена, а также его портрет…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>15.08.2016</span>
@@ -1583,7 +1583,7 @@
         <a class="vn-anons-title" href="15_raduzhnyj-otprazdnoval-yubilej.htm">Радужный отпраздновал юбилей</a>
         <p class="vn-anons-excerpt">В субботу, 13 августа, микрорайон Радужный отметил 40-летие. Праздник совместили с Днем строителя и юбилеем градообразующей строительной компании. Сами радужнинцы считают этот…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Блоги">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Блоги</span>
           <span>15.08.2016</span>
@@ -1592,7 +1592,7 @@
         <a class="vn-anons-title" href="15_kotlyachkov-provyol-urok-v-pole.htm">Сельхозминистр Алексей Котлячков провёл урок в поле</a>
         <p class="vn-anons-excerpt">Мы не откроем большого секрета, если скажем, что нынешняя молодёжь в нашем районе вообще не имеет представления о работе в сельском хозяйстве. Выросшее поколение не знает запаха…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>15.08.2016</span>
@@ -1601,7 +1601,7 @@
         <a class="vn-anons-title" href="15_serdechnye-klapany-i-vyrashhivat-ovoshhi.htm">В промпарке Кирово-Чепецка будут производить сердечные клапаны и выращивать овощи</a>
         <p class="vn-anons-excerpt">Стало известно, какие инвестпроекты планируется разместить в будущем промпарке в Кирово-Чепецке. Как сообщили в министерстве развития предпринимательства, торговли и внешних…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Блоги">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Блоги</span>
           <span>15.08.2016</span>
@@ -1610,7 +1610,7 @@
         <a class="vn-anons-title" href="15_spasibo-bykovu-za-eto.htm">Спасибо Быкову за это</a>
         <p class="vn-anons-excerpt">1.Еще совсем недавно, привокзальная площадь Кирова встречала гостей города унылым видом ярмарки, с хамовитыми торгашками, продающими тухлые помидоры: 2.И спящими бомжами, которые…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>15.08.2016</span>
@@ -1619,7 +1619,7 @@
         <a class="vn-anons-title" href="15_prosrochennogo-kredita-za-oao-pravda.htm">Правительство области заплатит 54 миллиона просроченного кредита за ОАО «Правда»</a>
         <p class="vn-anons-excerpt">Помогая развитию предприятий, правительство Кировской области иногда выступает гарантом в получении бизнесменами кредитов в коммерческих банках. Если предприятие становится…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>15.08.2016</span>
@@ -1628,7 +1628,7 @@
         <a class="vn-anons-title" href="15_a-goloslovno-zayavlyat-ne-xochu.htm">Игорь Васильев: «Первые выводы о Кировской области делать еще рано, а голословно заявлять не хочу»</a>
         <p class="vn-anons-excerpt">Врио губернатора Кировской области Игорь Васильев дал пресс-конференцию федеральным СМИ в ТАСС. Столичных журналистов больше всего интересовало, как новый глава региона…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Блоги">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Блоги</span>
           <span>15.08.2016</span>
@@ -1637,7 +1637,7 @@
         <a class="vn-anons-title" href="15_ustala-ot-zhary-xronika-vodoemov.htm">Рыба устала от жары: Хроника водоемов</a>
         <p class="vn-anons-excerpt">Заканчивается вторая неделя августа, а улучшения клева не наблюдается. Виной этому нынешнее жаркое лето и постепенное обмеление Вятки и ее крупных притоков: «замыло» многие ямы…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>15.08.2016</span>
@@ -1646,7 +1646,7 @@
         <a class="vn-anons-title" href="15_izbavilis-ot-idejnogo-borca.htm">«Избавились» от идейного борца: из предвыборной гонки в Госдуму выбыл Николай Дубравин</a>
         <p class="vn-anons-excerpt">Николай Дубравин — трибун и активный деятель кировского отделения ЛДПР — выбыл из предвыборной гонки в Госдуму А заодно выкинут из кандидатского списка в Законодательное собрание…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>15.08.2016</span>
@@ -1655,7 +1655,7 @@
         <a class="vn-anons-title" href="15_eks-mer-proletel-nad-zaksom.htm">Экс-мэр пролетел над ЗакСом: с предвыборной гонки в ОЗС снят экс-мэр Кирова Василий Киселев</a>
         <p class="vn-anons-excerpt">Во вторник, 9 августа, по решению Территориальной избирательной комиссии Первомайского района снят с предвыборной гонки в Законодательное собрание области экс-мэр Кирова Василий…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>15.08.2016</span>
@@ -1664,7 +1664,7 @@
         <a class="vn-anons-title" href="15_olimpiade-v-rio-de-zhanejro.htm">Кировские молодогвардейцы поддержали флешмобом «РОССИЯ ВПЕРЕД!» олимпийцев, защищающих нашу страну на Олимпиаде в Рио-де-Жанейро</a>
         <p class="vn-anons-excerpt">В субботу, 13 августа, на мини-футбольной площадке стадиона «Динамо» молодогвардейцы при поддержке Управления по делам молодежи, физической культуры и спорту администрации города…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>15.08.2016</span>
@@ -1673,7 +1673,7 @@
         <a class="vn-anons-title" href="15_oblasti-otkryvaetsya-oxota-na-dich.htm">C 20 августа в Кировской области открывается охота на дичь</a>
         <p class="vn-anons-excerpt">С 20 августа в охотничьих угодьях Кировской области открывается осенне–зимний сезон охоты на водоплавающую и боровую дичь. Об этом сообщили в региональном министерстве охраны…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>15.08.2016</span>
@@ -1682,7 +1682,7 @@
         <a class="vn-anons-title" href="15_zhitel-sovetska-zarezal-sobstvennogo-zyatya.htm">Житель Советска зарезал собственного зятя</a>
         <p class="vn-anons-excerpt">ЧП произошло 14 августа во дворе одного из частных домов по ул. Набережной города Советска. По предварительной информации, озвученной следственным управление СК РФ по Кировской…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Блоги">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Блоги</span>
           <span>15.08.2016</span>
@@ -1691,7 +1691,7 @@
         <a class="vn-anons-title" href="15_do-100-000-rublej-2.htm">Новый Hyundai с выгодой до 100 000 рублей!</a>
         <p class="vn-anons-excerpt">Старт новой программы Лояльности! Вы уже являетесь владельцем Hyundai и хотите обменять его на новый автомобиль Hyundai на выгодных условиях? Теперь вам не нужно тратить время на…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>15.08.2016</span>
@@ -1700,7 +1700,7 @@
         <a class="vn-anons-title" href="15_zavod-na-postavke-dizelnogo-topliva.htm">Мошенники «нагрели» кировский завод на поставке дизельного топлива</a>
         <p class="vn-anons-excerpt">В УМВД России по городу Кирову обратился 24-летний работник одного из заводов Кировской области с заявлением о том, что он стал жертвой мошенников. Потерпевший пояснил, что ему…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>15.08.2016</span>
@@ -1709,7 +1709,7 @@
         <a class="vn-anons-title" href="15_problemy-s-polucheniem-polisov-osago.htm">Кировчане пожаловались Игорю Васильеву на проблемы с получением полисов ОСАГО</a>
         <p class="vn-anons-excerpt">Жалобы на невозможность заключить договоры обязательного страхования автогражданской ответственности оказались одними из самых распространенных среди писем, которые поступают от…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Блоги">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Блоги</span>
           <span>13.08.2016</span>
@@ -1718,7 +1718,7 @@
         <a class="vn-anons-title" href="13_otremontiroval-dorogi-k-147-tovarishhestvam.htm">Союз садоводов России отремонтировал дороги к 147 товариществам</a>
         <p class="vn-anons-excerpt">11 августа грейдер побывал в СНТ «Мичуринец»-1 и «Мичуринец»-2 Эти большие СНТ (по 200 участков каждый) расположены на высоком живописном берегу реки Вятки, в районе села…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Блоги">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Блоги</span>
           <span>12.08.2016</span>
@@ -1727,7 +1727,7 @@
         <a class="vn-anons-title" href="12_kirovskie-stroiteli-otchitalis-ob-uspexax.htm">Кировские строители отчитались об успехах</a>
         <p class="vn-anons-excerpt">Накануне Дня строителя чествовали тех, кто внес значительный вклад в развитие отрасли. 14 августа — особый день для Кировской области. Во второе воскресенье августа принимают…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>12.08.2016</span>
@@ -1736,7 +1736,7 @@
         <a class="vn-anons-title" href="12_v-kirove-vypolneny-na-70.htm">Мэрия: работы по ремонту дорог в Кирове выполнены на 70%</a>
         <p class="vn-anons-excerpt">В пятницу, 12 августа в ходе выездного рабочего совещания глава города Владимир Быков вслед за врио губернатора объехал Нововятск, где проконтролировал ход дорожных работ на…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>12.08.2016</span>
@@ -1745,7 +1745,7 @@
         <a class="vn-anons-title" href="12_rieltory-uluchshili-mobilnuyu-planirovku-biznesa.htm">Кировские риэлторы улучшили мобильную «планировку» бизнеса</a>
         <p class="vn-anons-excerpt">12 августа 2016 год. В Кировской области агенты недвижимости теперь знают, как выгодно решить не только квартирные, но и мобильные вопросы. В своей работе представители…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>12.08.2016</span>
@@ -1754,7 +1754,7 @@
         <a class="vn-anons-title" href="12_pokryta-otxozhimi-mestami-chelovecheskoj-zhiznedeyat.htm">Журналисткое расследование: Вятская земля, о чьей чистоте и тотальном озеленении фанфарят местные чиновники, густо покрыта отхожими местами</a>
         <p class="vn-anons-excerpt">Полтора часа хватило редакции «Вятского наблюдателя» на то, чтобы в городе и непосредственной от него близости — только в западном направлении — обнаружить четыре свалки, о…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>12.08.2016</span>
@@ -1763,7 +1763,7 @@
         <a class="vn-anons-title" href="12_krasnyj-ximik-vyvezli-yadovitye-shpaly.htm">После вмешательства ОНФ из микрорайона Красный Химик вывезли ядовитые шпалы</a>
         <p class="vn-anons-excerpt">Жители микрорайона Красный Химик города Кирова обратились в Общероссийский народный фронт с просьбой о помощи. По их словам, никто не реагировал на их многочисленные обращения во…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>12.08.2016</span>
@@ -1772,7 +1772,7 @@
         <a class="vn-anons-title" href="12_kachestvo-remonta-dorog-v-kirove.htm">Игорь Васильев проверил качество ремонта дорог в Кирове</a>
         <p class="vn-anons-excerpt">Врио губернатора Игорь Васильев вечером 11 августа принял участие в осмотре ремонтируемого участка улицы Советской в Нововятском районе областного центра. Как пояснили в…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Блоги">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Блоги</span>
           <span>12.08.2016</span>
@@ -1781,7 +1781,7 @@
         <a class="vn-anons-title" href="12_pryamoe-sotrudnichestvo-so-stolichnymi-kollegami.htm">Мужской клуб «Малина» начинает прямое сотрудничество со столичными коллегами!</a>
         <p class="vn-anons-excerpt">Дорогие друзья, сегодня мне хочется поделиться с вами своими яркими впечатлениями от недавней поездки в Москву к Лаки Ли — основателю «Ассоциации Стриптиз Клубов России» и…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>12.08.2016</span>
@@ -1790,7 +1790,7 @@
         <a class="vn-anons-title" href="12_goryachaya-liniya-po-tarifam-zhkx.htm">В Кировской области откроется «горячая линия» по тарифам ЖКХ</a>
         <p class="vn-anons-excerpt">Как сообщает Региональная служба по тарифам Кировской области, для консультирования граждан по вопросам тарифного регулирования на тепловую, электрическую энергию и услуги…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>12.08.2016</span>
@@ -1799,7 +1799,7 @@
         <a class="vn-anons-title" href="12_vooruzhennom-konflikte-na-territorii-ukrainy.htm">Кировчанину грозит до 7 лет тюрьмы за участие в вооруженном конфликте на территории Украины</a>
         <p class="vn-anons-excerpt">Прокуратура Кировской области утвердила обвинительное заключение по уголовному делу в отношении 24-летнего жителя Кирова, обвиняемого в участии в вооруженном конфликте в качестве…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>12.08.2016</span>
@@ -1808,7 +1808,7 @@
         <a class="vn-anons-title" href="12_vo-vremya-otdyxa-na-prirode.htm">Что может помешать хорошей связи во время отдыха на природе?</a>
         <p class="vn-anons-excerpt">В летние выходные объем звонков и интернет-трафика за городом увеличивается на 20-30%. Это объясняется стремлением жителей мегаполисов выехать на природу. Как в поездке к водоему…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>12.08.2016</span>
@@ -1817,7 +1817,7 @@
         <a class="vn-anons-title" href="12_tolko-vyigrali-ot-produktovogo-embargo.htm">Рапс да дело. Вятские сельхозпроизводители только выиграли от продуктового эмбарго</a>
         <p class="vn-anons-excerpt">Ровно два года назад 6 августа 2014 года испанский деликатес — сыровяленый окорок хамон, сыры «Дорблю» и «Пармезан», а также сотни других европейских продуктов питания из…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>12.08.2016</span>
@@ -1826,7 +1826,7 @@
         <a class="vn-anons-title" href="12_kvartir-najdena-mertvoj-semejnaya-para.htm">В Нововятске в одной из квартир найдена мертвой семейная пара</a>
         <p class="vn-anons-excerpt">В среду, 10 августа в отдел полиции №3 УМВД по городу Кирову обратились жильцы дома по улице Ленина Нововятского района, которые сообщили о том, что их соседка уже около двух…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Блоги">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Блоги</span>
           <span>11.08.2016</span>
@@ -1835,7 +1835,7 @@
         <a class="vn-anons-title" href="11_i-realii-raboty-mediciny-segodnya.htm">Самоотверженная работа врача в 1912 году и реалии работы медицины сегодня…</a>
         <p class="vn-anons-excerpt">Наблюдая сегодня за той легковесной реформаторской деятельностью наших чиновников от медицины, реформы которых направлены на экономию бюджетных средств для «пиления», а не на…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Народные новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Народные новости</span>
           <span>11.08.2016</span>
@@ -1844,7 +1844,7 @@
         <a class="vn-anons-title" href="11_chistyx-prudax-lishaet-nas-zhilya.htm">Путепровод в чистых прудах лишает нас жилья</a>
         <p class="vn-anons-excerpt">В связи со строительством путепровода федерального значения, соединяющего два микрорайона города, дома по ул. Ивана Попова 40,42,44,44-а,48 и по ул. Комсомольской д. 101 попадают…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>11.08.2016</span>
@@ -1853,7 +1853,7 @@
         <a class="vn-anons-title" href="11_prodazhu-oborudovaniya-kotelnoj-na-metallolom.htm">На главу Светлополянска завели уголовное дело за продажу оборудования котельной на металлолом</a>
         <p class="vn-anons-excerpt">Следственное управление СК РФ по Кировской области сообщило о возбуждении уголовного дела в отношении главы Светлополянского городского поселения Михаила Галочкина. Он обвиняется…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>11.08.2016</span>
@@ -1862,7 +1862,7 @@
         <a class="vn-anons-title" href="11_partii-na-vyborax-v-ozs.htm">«РОТ Фронт» выйдет на пикет из-за отказа избиркома зарегистрировать список партии на выборах в ОЗС</a>
         <p class="vn-anons-excerpt">Избирательная комиссия Кировской области намерена отказать кировскому региональному отделению партии «Российский Объединенный Трудовой Фронт» в регистрации областного списка…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Блоги">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Блоги</span>
           <span>11.08.2016</span>
@@ -1871,7 +1871,7 @@
         <a class="vn-anons-title" href="11_den-pervyj-chernogoriya.htm">День первый. Черногория</a>
         <p class="vn-anons-excerpt">Уже не первый год домашнее лето минует меня без особых отягощений: в2014-м жила в Майами, где дочь родила девочку, названную в США Мирослава Котофф, крещенную в России Марией…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>11.08.2016</span>
@@ -1880,7 +1880,7 @@
         <a class="vn-anons-title" href="11_beremennuyu-zhenu-nozhom-v-zhivot.htm">Житель Уржумского района из ревности пырнул беременную жену ножом в живот</a>
         <p class="vn-anons-excerpt">ЧП произошло поздно вечером 6 августа в деревне Фролята Уржумского района. Во время бурного застолья в квартире знакомых 24-летний мужчина ударил свою жену ножом в живот, чем…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Народные новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Народные новости</span>
           <span>11.08.2016</span>
@@ -1889,7 +1889,7 @@
         <a class="vn-anons-title" href="11_mirninskom-gorodskom-poselenii-orichevskogo-rajona.htm">ООО «Барс» ведёт незаконную (без лицензии) добычу песка в Мирнинском городском поселении Оричевского района</a>
         <p class="vn-anons-excerpt">ООО «Барс» (Игнатян М.В.)ведёт незаконную (без лицензии) добычу песка в Мирнинском городском поселении Оричевского района. Песок копают на берегу реки. Вятка рядом с д. Новожилы…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>11.08.2016</span>
@@ -1898,7 +1898,7 @@
         <a class="vn-anons-title" href="11_ustroil-vnezapnuyu-proverku-kirovskix-poliklinik.htm">Игорь Васильев устроил внезапную проверку кировских поликлиник</a>
         <p class="vn-anons-excerpt">Рейд врио губернатора состоялся утром 11 августа по итогам первых обращений, поступивших на личную почту главы региона. В 7 утра он отправился с проверкой в поликлиники города…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Народные новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Народные новости</span>
           <span>11.08.2016</span>
@@ -1907,7 +1907,7 @@
         <a class="vn-anons-title" href="11_sudimym-rylom-v-kazachij-ryad.htm">Судимым рылом — в казачий ряд</a>
         <p class="vn-anons-excerpt">В уставе каждой казачьей организации России четко указывается, что ее членом не может быть человек с судимостью. Такие люди не принимаются и при совершении преступления…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>11.08.2016</span>
@@ -1916,7 +1916,7 @@
         <a class="vn-anons-title" href="11_kogo-nichego-net-krome-lopaty.htm">Александр Перескоков – КТК: «Нанимайте нормальных подрядчиков, а не тех, у кого ничего нет, кроме лопаты»</a>
         <p class="vn-anons-excerpt">Глава администрации города Кирова Александр Перескоков раскритиковал «Кировскую теплоснабжающую компанию» за неудовлетворительную подготовку к отопительному сезону. Это произошло…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Блоги">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Блоги</span>
           <span>11.08.2016</span>
@@ -1925,7 +1925,7 @@
         <a class="vn-anons-title" href="11_internet-v-uchebnyx-korpusax-vyatgu.htm">«Ростелеком» организовал скоростной интернет в учебных корпусах ВятГУ</a>
         <p class="vn-anons-excerpt">Три учебных корпуса Вятского государственного университета (ВятГУ) на улицах Ленина, Орловской и Молодой гвардии получили доступ к сети передачи данных «Ростелекома». В рамках…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>11.08.2016</span>
@@ -1934,7 +1934,7 @@
         <a class="vn-anons-title" href="11_dazhe-samye-ostrye-voprosy-kirovchan.htm">Сергей Доронин готов отвечать на любые, даже самые острые вопросы кировчан</a>
         <p class="vn-anons-excerpt">Депутат Госдумы Сергей Доронин посетил южные районы области. Встречи с избирателями прошли в городах Малмыж, Вятские Поляны и посёлке Красная Поляна. Внимательно выслушав отчёт…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>11.08.2016</span>
@@ -1943,7 +1943,7 @@
         <a class="vn-anons-title" href="11_arestovali-zemelnyj-uchastok-v-podmoskove.htm">У Никиты Белых арестовали земельный участок в Подмосковье</a>
         <p class="vn-anons-excerpt">Басманный райсуд Москвы арестовал земельный участок в Подмосковье, принадлежащий экс-губернатору Кировской области Никиты Белых, обвиняемому в получении особо крупной взятки.…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>10.08.2016</span>
@@ -1952,7 +1952,7 @@
         <a class="vn-anons-title" href="10_podrobnee-na-tass-httptass-ruproisshestviya3526006.htm">ТАСС: Суд арестовал имущество Белых в рамках уголовного дела о получении взятки</a>
         <p class="vn-anons-excerpt">В свою очередь адвокат экс-губернатора Кировской области заявил, что ему ничего не известно о наложении ареста Никита Белых Басманный суд Москвы наложил обеспечительный арест на…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Народные новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Народные новости</span>
           <span>10.08.2016</span>
@@ -1961,7 +1961,7 @@
         <a class="vn-anons-title" href="10_vybory-v-uninskom-rajone.htm">Выборы в Унинском районе</a>
         <p class="vn-anons-excerpt">Информация о злоупотреблениях властью в Унинском районе перед местными выборами депутатов районной думы и главы района: 1. Глава района является кандидатом в депутаты районной…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>10.08.2016</span>
@@ -1970,7 +1970,7 @@
         <a class="vn-anons-title" href="10_kirove-nachala-rabotu-svetovaya-vystavka.htm">В Кирове начала работу световая выставка</a>
         <p class="vn-anons-excerpt">Художественно-образовательный проект изобразительной голографии — выставка «Магия. Живущие в свете». Экспозиция, представляет новую грань современного искусства и оптического…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>10.08.2016</span>
@@ -1979,7 +1979,7 @@
         <a class="vn-anons-title" href="10_v-gubernatorskix-vyborax-2017-goda.htm">Игорь Васильев будет участвовать в губернаторских выборах 2017 года</a>
         <p class="vn-anons-excerpt">Врио губернатора Кировской области Игорь Васильев планирует принять участие в выборах главы региона, которые состоятся в сентябре 2017 года. Это намерение он подтвердил в…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>10.08.2016</span>
@@ -1988,7 +1988,7 @@
         <a class="vn-anons-title" href="10_obshhestvennyx-mestax-v-pyanom-vide.htm">Житель Кировской области за 3 месяца умудрился «заработать» 255 суток ареста за появление в общественных местах в пьяном виде</a>
         <p class="vn-anons-excerpt">Своеобразный рекорд был поставлен 58-летним жителем Санчурска. Как следует из материалов дела, мужчина еще в 2009 году осужден за совершение тяжкого преступления. Освободившись…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>10.08.2016</span>
@@ -1997,7 +1997,7 @@
         <a class="vn-anons-title" href="10_nep-v-lesnoj-otrasli-regiona.htm">Игорь Васильев пообещал начать НЭП в лесной отрасли региона</a>
         <p class="vn-anons-excerpt">Врио губернатора Игорь Васильев намерен заняться наведением порядка в лесной отрасли Кировской области. Об этом он сообщил в интервью РИА Новости, отвечая на вопрос о том, что он…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Блоги">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Блоги</span>
           <span>10.08.2016</span>
@@ -2006,7 +2006,7 @@
         <a class="vn-anons-title" href="10_ishhu-rabotu-malchikom-dlya-bitya.htm">Ищу работу «мальчиком для битья»…</a>
         <p class="vn-anons-excerpt">Ищу работу. Ищу работу в администрации. Кем? Мальчиком для битья… Скажете, нет такой должности?.. Может быть, в документах отдела кадров она носит другое название, — суть от…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Блоги">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Блоги</span>
           <span>10.08.2016</span>
@@ -2015,7 +2015,7 @@
         <a class="vn-anons-title" href="10_slivnoj-bachok.htm">Сливной бачок</a>
         <p class="vn-anons-excerpt">Прочитал статью с громким названием «Уголовные списки». Она гордо начинается со слов: «На прошлой неделе областной избирком снял с выборов в Заксобрание трех кандидатов от…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>10.08.2016</span>
@@ -2024,7 +2024,7 @@
         <a class="vn-anons-title" href="10_otnosheniya-s-13-letnej-devochkoj.htm">49-летнему жителю Орлова грозит срок за сексуальные отношения с 13-летней девочкой</a>
         <p class="vn-anons-excerpt">В Орловском районе возбуждено уголовное дело в отношении 49-летнего мужчины, который подозревается в совершении преступления по ч. 3 ст. 134 УК РФ «Половое сношение с лицом, не…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>10.08.2016</span>
@@ -2033,7 +2033,7 @@
         <a class="vn-anons-title" href="10_i-ix-roditeli-a-rabotodateli.htm">Игорь Васильев: «Целевой аудиторией для вузов должны быть не дети и их родители, а работодатели»</a>
         <p class="vn-anons-excerpt">Врио губернатора Кировской области намерен переориентировать высшее образование в регионе с потребностей выпускников школ на потребности предприятий. В своем интервью агентству…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>10.08.2016</span>
@@ -2042,7 +2042,7 @@
         <a class="vn-anons-title" href="10_unikalnuyu-operaciyu-po-peresadke-kozhi.htm">В Кирове провели уникальную операцию по пересадке кожи</a>
         <p class="vn-anons-excerpt">Врачи областного Центра травматологии, ортопедии и нейрохирургии провели уникальную операцию по пересадке кожного лоскута 35-летней женщине. Как сообщили в региональном…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>10.08.2016</span>
@@ -2051,7 +2051,7 @@
         <a class="vn-anons-title" href="10_dorogi-i-obespechenie-detskix-sadov.htm">Кировчане в личных письмах Игорю Васильеву уже пожаловались на дороги и обеспечение детских садов</a>
         <p class="vn-anons-excerpt">В среду, 10 августа в 8.00 на сайте правительства Кировской области начал работать раздел «Письмо главе региона». Обращения поступают на личную электронную почту врио губернатора…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>10.08.2016</span>
@@ -2060,7 +2060,7 @@
         <a class="vn-anons-title" href="10_izmenyatsya-tri-marshruta-obshhestvennogo-transporta.htm">С 29 августа в Кирове изменятся три маршрута общественного транспорта</a>
         <p class="vn-anons-excerpt">Городская комиссия по рассмотрению изменений маршрутов общественного транспорта приняла решение об изменении автобусных маршрутов №№ 11, 33 и 39. Как сообщают в администрации…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>10.08.2016</span>
@@ -2069,7 +2069,7 @@
         <a class="vn-anons-title" href="10_i-ispolzovaniya-zemel-sx-naznacheniya.htm">В Кировской области открыта «горячая телефонная линия » по вопросам ценообразования, охраны окружающей среды и использования земель с/х назначения</a>
         <p class="vn-anons-excerpt">В Кировской области начала работать «горячая телефонная линия», где принимаются предложения, обращения и жалобы жителей Кировской области по вопросам реализации в регионе 4…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>10.08.2016</span>
@@ -2078,7 +2078,7 @@
         <a class="vn-anons-title" href="10_novyj-sposob-platy-za-otoplenie.htm">Более 60% опрошенных кировчан проголосовали за новый способ платы за отопление</a>
         <p class="vn-anons-excerpt">На официальном сайте администрации города Кирова продолжается голосование за выбор методики расчета оплаты тепловой энергии. Всего по данным на 9 августа проголосовало 1 725…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>10.08.2016</span>
@@ -2087,7 +2087,7 @@
         <a class="vn-anons-title" href="10_ukazaniya-uchastkov-i-garantijnyx-srokov.htm">ОПКО: контракты на ремонт дорог в Кировской области заключаются без указания участков и гарантийных сроков</a>
         <p class="vn-anons-excerpt">Контракты на ремонт дорог в Кировской области заключаются без указания конкретных участков и гарантийных сроков. Об этом 9 августа на встрече с врио губернатора Кировской области…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>10.08.2016</span>
@@ -2096,7 +2096,7 @@
         <a class="vn-anons-title" href="10_velikoj-otechestvennoj-otpravilis-v-artek.htm">Победители конкурса сочинений о героях Великой Отечественной отправились в «Артек»</a>
         <p class="vn-anons-excerpt">9 августа в международный лагерь «Артек» вылетела первая группа школьников-победителей конкурса сочинений о Героях Великой Отечественной войны. Напомним, что конкурс сочинений…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>09.08.2016</span>
@@ -2105,7 +2105,7 @@
         <a class="vn-anons-title" href="09_lichno-otvechat-na-zhaloby-kirovchan.htm">Пишите письма, господа: Игорь Васильев сообщил, что будет лично отвечать на жалобы кировчан</a>
         <p class="vn-anons-excerpt">Врио губернатора Кировской области Игорь Васильев намерен лично принимать письма от жителей региона и отвечать на них. Об этом он сообщил 9 августа во время встречи с советом…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Блоги">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Блоги</span>
           <span>09.08.2016</span>
@@ -2114,7 +2114,7 @@
         <a class="vn-anons-title" href="09_kazachij-sxod-vrkoo-avgust-2016.htm">Состоялся казачий сход ВРКОО — август 2016</a>
         <p class="vn-anons-excerpt">07 августа 2016 года в учебных классах Спасского собора по адресу: г. Киров Казанская, 50 по благословению отца Петра, отвечающего в Вятской Епархии за казачество, состоялся…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>09.08.2016</span>
@@ -2123,7 +2123,7 @@
         <a class="vn-anons-title" href="09_poyavitsya-kazachij-voenno-patrioticheskij-centr.htm">В Кирове появится казачий военно-патриотический центр</a>
         <p class="vn-anons-excerpt">Автором проекта выступил помощник директора по воспитательной работе Волго-Вятского института (филиала) МГЮА Михаил Смирнов. Свой проект он представил в рамках всероссийского…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>09.08.2016</span>
@@ -2132,7 +2132,7 @@
         <a class="vn-anons-title" href="09_festival-shlyap-v-vyatskix-polyanax.htm">Пять тысяч человек посетили «Фестиваль Шляп» в Вятских Полянах</a>
         <p class="vn-anons-excerpt">В Кировской области 6 августа впервые прошёл «Фестиваль Шляп». Он состоялся в Вятских Полянах по инициативе предпринимательского сообщества и при поддержке администрации города.…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>09.08.2016</span>
@@ -2141,7 +2141,7 @@
         <a class="vn-anons-title" href="09_olimpiady-po-fizike-aleksandrom-artemevym.htm">Игорь Васильев встретился с победителем международной олимпиады по физике Александром Артемьевым</a>
         <p class="vn-anons-excerpt">8 августа врио губернатора Кировской области Игорь Васильев встретился с выпускником Кировского физико-математического лицея Александром Артемьевым. 17 июля Александр завоевал…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>09.08.2016</span>
@@ -2150,7 +2150,7 @@
         <a class="vn-anons-title" href="09_na-rouming-v-blizhnem-zarubezhe.htm">МегаФон снизил цены на роуминг в ближнем зарубежье</a>
         <p class="vn-anons-excerpt">8 августа 2016 года. Кировчане, отправляющиеся в Армению, Беларусь, Киргизию или Казахстан, могут подключить новую опцию «Соседние Страны». Она существенно снизит расходы на…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>09.08.2016</span>
@@ -2159,7 +2159,7 @@
         <a class="vn-anons-title" href="09_pensionerov-pod-vidom-ix-syna.htm">Задержан мошенник, выманивавший деньги у кировских пенсионеров под видом их сына</a>
         <p class="vn-anons-excerpt">На днях в Челябинской области был задержан 33-летний мужчина, подозреваемый в совершении около двух десятков мошенничеств дистанционным способом. Злоумышленник действовал по…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>09.08.2016</span>
@@ -2168,7 +2168,7 @@
         <a class="vn-anons-title" href="09_biznes-protiv-pokemonov.htm">Бизнес против покемонов</a>
         <p class="vn-anons-excerpt">«МегаФон» предлагает корпоративным клиентам не переживать о том, как используют служебный мобильный интернет их сотрудники. С услугой «Интернет для дела» мобильным интернетом…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Народные новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Народные новости</span>
           <span>09.08.2016</span>
@@ -2177,7 +2177,7 @@
         <a class="vn-anons-title" href="09_shabalinskogo-rajona-glushkovu-m-h.htm">Главе Шабалинского района Глушкову M.H.</a>
         <p class="vn-anons-excerpt">Уважаемый Михаил Николаевич! Абсолютно не рядовой случай произошел в нашем paйоне с главой администрации Пересторониным А.В. Общественности известно и он сам на депутатской…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>09.08.2016</span>
@@ -2186,7 +2186,7 @@
         <a class="vn-anons-title" href="09_baxta-zakryli-po-resheniyu-suda.htm">Автобусный маршрут «Киров – Бахта» закрыли по решению суда</a>
         <p class="vn-anons-excerpt">В Кирове решением Октябрьского районного суда закрыт пригородный автобусный маршрут №119 «Киров-Бахта», пассажирские перевозки по которому осуществляло ООО «Ространс». Как…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>08.08.2016</span>
@@ -2195,7 +2195,7 @@
         <a class="vn-anons-title" href="08_molodyozhnyj-delovoj-forum-tvoj-rost.htm">В Кирове прошел молодёжный деловой форум «Твой Рост»</a>
         <p class="vn-anons-excerpt">5 августа в Кирове прошёл деловой форум «Твой Рост», в котором приняло участие около 200 человек. Его главной темой стала поддержка малого и среднего бизнеса, а также обсуждение…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>08.08.2016</span>
@@ -2204,7 +2204,7 @@
         <a class="vn-anons-title" href="08_ippodrom-perenesut-v-drugoe-mesto.htm">Остановку «Ипподром» перенесут в другое место</a>
         <p class="vn-anons-excerpt">В Кирове остановка общественного транспорта «Ипподром» временно сменит дислокацию. Как сообщают в администрации города, уже 9 августа остановочный павильон будет перенесен на 150…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>08.08.2016</span>
@@ -2213,7 +2213,7 @@
         <a class="vn-anons-title" href="08_v-putina-itogi-pervoj-nedeli.htm">Врио губернатора стал земляк и сослуживец В.Путина: итоги первой недели работы Васильева в регионе</a>
         <p class="vn-anons-excerpt">Официальное представление кировской общественности врио губернатора Игоря Васильева, который был назначен 28 июля указом президента Владимира Путина, состоялось спустя два дня…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>08.08.2016</span>
@@ -2222,7 +2222,7 @@
         <a class="vn-anons-title" href="08_rejsy-iz-kirova-v-moskvu.htm">«Саратовские авиалинии» откроют рейсы из Кирова в Москву</a>
         <p class="vn-anons-excerpt">С 31 октября аэропорт «Победилово» и авиакомпания «Саратовские авиалинии» приступают к выполнению рейсов Киров – Москва (Домодедово) – Киров на комфортабельных воздушных судах…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>08.08.2016</span>
@@ -2231,7 +2231,7 @@
         <a class="vn-anons-title" href="08_remont-dorog-na-novovyatskom-napravlenii.htm">В Кирове продолжится ремонт дорог на нововятском направлении</a>
         <p class="vn-anons-excerpt">Специалисты муниципалитета рассказали об итогах дорожного ремонта прошлой недели и о планах на текущую семидневку. Как сообщил исполняющий обязанности начальника управления…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Блоги">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Блоги</span>
           <span>08.08.2016</span>
@@ -2240,7 +2240,7 @@
         <a class="vn-anons-title" href="08_saraem-a-slova-prezidenta-vranyom.htm">На Брянщине глава района закрыл сельскую школу, назвав её «сараем», а слова президента — враньём</a>
         <p class="vn-anons-excerpt">После ликвидации в новом веке 25-ти тысяч школ в делах российской «оптимизации» на какой-то период наступило затишье. Даже прошли парламентские слушания, где депутаты рассуждали…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Блоги">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Блоги</span>
           <span>08.08.2016</span>
@@ -2249,7 +2249,7 @@
         <a class="vn-anons-title" href="08_straxovoe-vymogatelstvo.htm">Страховое вымогательство</a>
         <p class="vn-anons-excerpt">Каждый год сталкиваюсь с вымогательством при оформлении страховки ОСАГО. Как так получилось, что я хочу (и обязан) заплатить больше 6-ти тысяч рублей страховой компании, но при…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Блоги">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Блоги</span>
           <span>08.08.2016</span>
@@ -2258,7 +2258,7 @@
         <a class="vn-anons-title" href="08_kb-xlynov-prixodit-v-urzhum.htm">АО КБ «Хлынов» приходит в Уржум</a>
         <p class="vn-anons-excerpt">В преддверии открытия нового офиса состоялась встреча руководства банка с предпринимателями района. Банк «Хлынов» продолжает реализацию стратегии развития, одно из важнейших…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>08.08.2016</span>
@@ -2267,7 +2267,7 @@
         <a class="vn-anons-title" href="08_zvanie-pochetnyj-grazhdanin-kirovskoj-oblasti.htm">Бывших милиционеров не бывает: Патриарху Кировской милиции Марату Эпштейну присвоено звание Почетный гражданин области</a>
         <p class="vn-anons-excerpt">За плечами полковника в отставке Марата Эпштейна 57 лет службы. Из них 20 в качестве председателя ветеранов органов внутренних дел и внутренних войск. За этот период ветеранская…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Блоги">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Блоги</span>
           <span>08.08.2016</span>
@@ -2276,7 +2276,7 @@
         <a class="vn-anons-title" href="08_filiala-kchxk-pokazali-luchshie-rezultaty.htm">Добровольные пожарные дружины филиала «КЧХК» показали лучшие результаты</a>
         <p class="vn-anons-excerpt">5 августа в Кирово-Чепецке прошли ежегодные соревнования ФГКУ «Специальное управление ФПС № 16 МЧС России» среди добровольных пожарных дружин (ДПД). В нем приняли участие команды…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>08.08.2016</span>
@@ -2285,7 +2285,7 @@
         <a class="vn-anons-title" href="08_centra-xoteli-nezakonno-postroit-garazhi.htm">В овраге Засора на месте культурно-оздоровительного центра хотели незаконно построить гаражи</a>
         <p class="vn-anons-excerpt">Первые лица Кирова в пятницу, 5 августа проинспектировали строящийся объект в овраге Засора областного центра. Внимание муниципальных властей он привлек после того, как…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Блоги">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Блоги</span>
           <span>08.08.2016</span>
@@ -2294,7 +2294,7 @@
         <a class="vn-anons-title" href="08_kommentarii-osuzhdennogo-pediatra.htm">Комментарии осужденного педиатра</a>
         <p class="vn-anons-excerpt">Еще два-три года назад безо всякого рвения я брала в работу «медицинские темы», честно сообщая людям, обратившимся в редакцию со своим горем и искренне считающим себя…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Блоги">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Блоги</span>
           <span>08.08.2016</span>
@@ -2303,7 +2303,7 @@
         <a class="vn-anons-title" href="08_zhitelyam-nashej-oblasti-ploxie-dorogi.htm">Во что обходятся жителям нашей области плохие дороги…</a>
         <p class="vn-anons-excerpt">«Где нет понятия о чести, там, конечно, остается искать одних выгод». А.П. Ермолов. С некоторых пор обращаю внимание на удивительное равнодушие большинства нашего населения к…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>08.08.2016</span>
@@ -2312,7 +2312,7 @@
         <a class="vn-anons-title" href="08_posetit-vse-rajony-kirovskoj-oblasti.htm">Игорь Васильев намерен посетить все районы Кировской области</a>
         <p class="vn-anons-excerpt">Врио губернатора Кировской области начал детальное знакомство с вверенным ему регионом. Он уже озвучил свои планы посетить в ближайшее время все районы Кировской области. 5-6…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>06.08.2016</span>
@@ -2321,7 +2321,7 @@
         <a class="vn-anons-title" href="06_sledovatelya-su-umvd-tatyanu-timkinu.htm">Кредиторы «Треста «Ямалстройгаздобыча» («ЯСГД») обратились с жалобой на следователя СУ УМВД Татьяну Тимкину</a>
         <p class="vn-anons-excerpt">Отказавшуюся признать их потерпевшими в уголовном деле, возбужденном в отношении бывшего конкурсного управляющего ЗАО “ЯСГД” Елены Урванцевой. Петиция от имени работников и…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Блоги">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Блоги</span>
           <span>06.08.2016</span>
@@ -2330,7 +2330,7 @@
         <a class="vn-anons-title" href="06_redakcii-stali-izvestny-konfidencialnye-podrobnosti.htm">Кто подставил Никиту Белых: Редакции стали известны конфиденциальные подробности</a>
         <p class="vn-anons-excerpt">Собственный источник газеты, имеющий отношение к силовым структурам, подтвердил первоначальную версию о том, что “слил” кировского губернатора “его советник по имени Антон”.…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>05.08.2016</span>
@@ -2339,7 +2339,7 @@
         <a class="vn-anons-title" href="05_obozreniya-na-teatralnoj-ploshhadi-2.htm">Кировская мэрия расторгла договор о размещении колеса обозрения на Театральной площади</a>
         <p class="vn-anons-excerpt">Между городской администрацией и представителем инвестора Валерия Крепостнова подписано соглашение о расторжении договора на размещение нестационарного аттракциона на Театральной…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Блоги">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Блоги</span>
           <span>05.08.2016</span>
@@ -2348,7 +2348,7 @@
         <a class="vn-anons-title" href="05_rostelekoma-podgotovilos-k-olimpiade-2016.htm">«Интерактивное ТВ» от «Ростелекома» подготовилось к Олимпиаде-2016</a>
         <p class="vn-anons-excerpt">В ночь с пятницы на субботу в Рио-де-Жанейро состоится церемония открытия XXXI Олимпиады и на стартовой станице интерфейса «Интерактивного ТВ» компании «Ростелеком» появился…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Блоги">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Блоги</span>
           <span>05.08.2016</span>
@@ -2357,7 +2357,7 @@
         <a class="vn-anons-title" href="05_na-hyundai-solaris-na-10.htm">Снижаем цены на Hyundai Solaris на 10%</a>
         <p class="vn-anons-excerpt">Жаркие цены только в августе! Дилерский центр Hyundai «Моторавто» готов сообщить приятную новость: совсем недавно, Hyundai Solaris, абсолютный лидер российского рынка, установил…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Блоги">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Блоги</span>
           <span>05.08.2016</span>
@@ -2366,7 +2366,7 @@
         <a class="vn-anons-title" href="05_v-kt-oktyabr-pervye-otzyvy.htm">Премьера “Отряд самоубийц” в кинотеатре “Октябрь”: первые отзывы</a>
         <p class="vn-anons-excerpt">Более 2500 зрителей уже посмотрели фильм “Отряд самоубийц” в кинотеатрах нашего города “Октябрь”, “Смена” и Дружба”. И некоторые из них поделились впечатлениями: “Необычный…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>05.08.2016</span>
@@ -2375,7 +2375,7 @@
         <a class="vn-anons-title" href="05_ozhidayutsya-pereboi-s-prirodnym-gazom.htm">В Кирове ожидаются перебои с природным газом</a>
         <p class="vn-anons-excerpt">ООО «Газпром межрегионгаз Киров» информирует потребителей природного газа, что в связи с предстоящими плановыми ремонтными работами с 8.00 8 августа до 8.00 часов 9 августа будет…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>05.08.2016</span>
@@ -2384,7 +2384,7 @@
         <a class="vn-anons-title" href="05_avto-v-den-rozhdeniya-docheri.htm">Житель Санчурского района угнал авто в день рождения дочери</a>
         <p class="vn-anons-excerpt">Празднование дня рождения дочери обернулось для 25-летнего жителя Кировской области приговором за угон автомобиля и вождение в пьяном виде. Как следует из материалов дела, еще в…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>05.08.2016</span>
@@ -2393,7 +2393,7 @@
         <a class="vn-anons-title" href="05_vyatka-podozrevaetsya-v-zloupotreblenii-polnomochiya.htm">Гендиректор ОАО «Ново-Вятка» подозревается в злоупотреблении полномочиями</a>
         <p class="vn-anons-excerpt">Прокуратура города Кирова добилась возбуждения уголовного дела в отношении генерального директора ОАО «Ново-Вятка». Он подозревается в злоупотреблении полномочиями, повлекшем…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>05.08.2016</span>
@@ -2402,7 +2402,7 @@
         <a class="vn-anons-title" href="05_zvonar-sygraet-na-ploskix-kolokolax.htm">В Кирове уникальный звонарь сыграет на плоских колоколах</a>
         <p class="vn-anons-excerpt">8 августа в 12.00 в кировской библиотеке для детей и юношества имени Альберта Лиханова (ул. Орловская, 17а) состоится творческая встреча с московским музыкантом Габриэлем…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Блоги">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Блоги</span>
           <span>05.08.2016</span>
@@ -2411,7 +2411,7 @@
         <a class="vn-anons-title" href="05_urzhumskie-sadovody-znayut-chto-delat.htm">Уржумские садоводы знают что делать</a>
         <p class="vn-anons-excerpt">Из плодов их труда готовится исконно русский напиток Настоящее богатство — бескрайние поля золотой ржи, спелые яблоки, сочные ягоды — много веков подряд дарит людям плодородная…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>05.08.2016</span>
@@ -2420,7 +2420,7 @@
         <a class="vn-anons-title" href="05_naemniki-ne-rasschitali-svoi-sily.htm">Житель Кировской области заказал избиение знакомого, однако наемники не рассчитали свои силы</a>
         <p class="vn-anons-excerpt">28 июля в правоохранительные органы поступило сообщение о том, что в селе Черновское Шабалинского района у своего дома обнаружен труп 41-летнего мужчины с ссадинами и ушибами…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>05.08.2016</span>
@@ -2429,7 +2429,7 @@
         <a class="vn-anons-title" href="05_sostoitsya-proshhanie-s-tamaroj-vetko.htm">В драмтеатре состоится прощание с Тамарой Ветко</a>
         <p class="vn-anons-excerpt">В субботу, 6 августа в 10.00 в здании Кировского драматического театра состоится прощание с народной артисткой России Тамарой Ветко. Напомним, она скончалась 3 августа. «В нашей…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>05.08.2016</span>
@@ -2438,7 +2438,7 @@
         <a class="vn-anons-title" href="05_pyaterochki-postroyat-v-kirovo-chepecke.htm">Распределительный центр «Пятерочки» построят в Кирово-Чепецке</a>
         <p class="vn-anons-excerpt">Торговая сеть «Пятерочка» построит свой распределительный центр в Кирово-Чепецке, об этом стало известно на конвенте, посвященном развитию моногородов. О планах «Пятерочки»…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Блоги">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Блоги</span>
           <span>04.08.2016</span>
@@ -2447,7 +2447,7 @@
         <a class="vn-anons-title" href="04_vybor-v-polzu-vyatka-banka.htm">6000 пенсионеров сделали свой выбор в пользу «Вятка Банка»</a>
         <p class="vn-anons-excerpt">Выход на пенсию – это один из жизненных этапов каждого человека, к которому нужно готовиться заблаговременно: заказывать справки в бухгалтерии, подавать документы в Пенсионный…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>04.08.2016</span>
@@ -2456,7 +2456,7 @@
         <a class="vn-anons-title" href="04_izmenyatsya-10-marshrutov-obshhestvennogo-transporta.htm">В Кирове изменятся 10 маршрутов общественного транспорта</a>
         <p class="vn-anons-excerpt">На период работ по реконструкции теплотрассы и временного прекращения движения всех видов автотранспорта в районе дома № 48 по ул. Карла Маркса на период с 20.00 5 августа до…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>04.08.2016</span>
@@ -2465,7 +2465,7 @@
         <a class="vn-anons-title" href="04_naznachen-novyj-prokuror-goroda-kirova.htm">Назначен новый прокурор города Кирова</a>
         <p class="vn-anons-excerpt">Приказом исполняющего обязанности Генерального прокурора РФ от 3 августа на должность прокурора города Кирова назначен младший советник юстиции 38-летний Руслан Саркитов, ранее…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>04.08.2016</span>
@@ -2474,7 +2474,7 @@
         <a class="vn-anons-title" href="04_na-stroitelstvo-detskogo-kosmicheskogo-centra.htm">Игорь Васильев пообещал найти в бюджете 63 млн на строительство Детского космического центра</a>
         <p class="vn-anons-excerpt">Врио губернатора Игорь Васильев продолжает знакомиться с ситуацией на знаковых стройках вверенного ему региона. В четверг, 4 августа — на следующий день после посещения…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>04.08.2016</span>
@@ -2483,7 +2483,7 @@
         <a class="vn-anons-title" href="04_iz-za-zazvonivshego-sotovogo-telefona.htm">В Кирове рабочий сорвался с высоты из-за зазвонившего сотового телефона</a>
         <p class="vn-anons-excerpt">Гострудинспекция завершила расследование тяжелого несчастного случая, который произошёл 13 июля на предприятии ООО «Стройэлектромонтаж» в микрорайоне Радужный города Кирова. Как…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>04.08.2016</span>
@@ -2492,7 +2492,7 @@
         <a class="vn-anons-title" href="04_proveli-unikalnuyu-operaciyu-na-pozvonochnike.htm">Кировские врачи провели уникальную операцию на позвоночнике</a>
         <p class="vn-anons-excerpt">Врачи Центра травматологии, ортопедии и нейрохирургии провели уникальную операцию на позвоночнике. Об этом сообщили в министерстве здравоохранения Кировской области. Пациенткой…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>04.08.2016</span>
@@ -2501,7 +2501,7 @@
         <a class="vn-anons-title" href="04_narodnaya-artistka-rossii-tamara-vetko.htm">Скончалась народная артистка России Тамара Ветко</a>
         <p class="vn-anons-excerpt">3 августа 2016 года ушла из жизни именитая актриса Кировского областного драматического театра, народная артистка РСФСР Тамара Ветко. Тамара Ивановна родилась в Симферополе в…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>04.08.2016</span>
@@ -2510,7 +2510,7 @@
         <a class="vn-anons-title" href="04_pochemu-ya-idu-na-vybory.htm">Александр Мальцев: Почему я иду на выборы?</a>
         <p class="vn-anons-excerpt">Вряд ли отыщется в нашей стране человек, которому незнакомо имя Александра Мальцева. Нет смысла перечислять его многочисленные регалии. Достаточно вспомнить озорную ребячью…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>04.08.2016</span>
@@ -2519,7 +2519,7 @@
         <a class="vn-anons-title" href="04_rynkom-akcionirovat-drugie-municipalnye-predpriyatiy.htm">Владимир Быков пообещал вслед за Центральным рынком акционировать другие муниципальные предприятия</a>
         <p class="vn-anons-excerpt">Глава города Кирова Владимир Быков встретился с предпринимателями, торгующими на Центральном рынке. В ходе разговора он вновь заверил торговцев, что во время реорганизации…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>04.08.2016</span>
@@ -2528,7 +2528,7 @@
         <a class="vn-anons-title" href="04_vasilev-sformiruet-gubernatorskij-kadrovyj-rezerv.htm">Игорь Васильев сформирует губернаторский кадровый резерв</a>
         <p class="vn-anons-excerpt">3 августа врио губернатора Игорь Васильев принял участие в заседании Совета ректоров вузов Кировской области и предложил вузам совместно принять участие в формировании…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>04.08.2016</span>
@@ -2537,7 +2537,7 @@
         <a class="vn-anons-title" href="04_kirove-perekroyut-na-troe-sutok.htm">Улицу Карла Маркса в Кирове перекроют на трое суток</a>
         <p class="vn-anons-excerpt">Улица Карла Маркса в районе Трансагентства будет закрыта для проезда всех видов транспорта с вечера пятницы по вечер понедельника, а точнее, с 20.00 5 августа до 20.00 8 августа.…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>04.08.2016</span>
@@ -2546,7 +2546,7 @@
         <a class="vn-anons-title" href="04_zemelnye-uchastki-na-beregu-vyatki.htm">В Кирове незаконно приватизировали земельные участки на берегу Вятки</a>
         <p class="vn-anons-excerpt">Кировская межрайонная природоохранная прокуратура оспаривает законность приватизации 7 земельных участков в береговой полосе реки Вятки на территории Нововятского района. Речь…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>03.08.2016</span>
@@ -2555,7 +2555,7 @@
         <a class="vn-anons-title" href="03_gambit-po-prokopovski.htm">Гамбит по-Прокоповски? Михаил Юрьевич пригрозил, что «заполнит рядом с собой всю скамью подсудимых»</a>
         <p class="vn-anons-excerpt">Не так давно заявив кулуарно, но достаточно громко для заинтересованных лиц, Михаил Юрьевич пригрозил, что “заполнит рядом с собой всю скамью подсудимых”, так как “насмотрелся и…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>03.08.2016</span>
@@ -2564,7 +2564,7 @@
         <a class="vn-anons-title" href="03_dembelskij-akkord-evgeniya-rychkova.htm">Дембельский аккорд Евгения Рычкова: мэр Слободского захватывает коммунальный бизнес?</a>
         <p class="vn-anons-excerpt">Евгений Рычков аффилированно обзавелся “помоечным бизнесом”? Как считают слободские депутаты, видимо, сомневаясь, что вновь будет избран главой города, действующий мэр подготовил…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>03.08.2016</span>
@@ -2573,7 +2573,7 @@
         <a class="vn-anons-title" href="03_vasilev-osmotrel-krupnejshie-strojki-kirova.htm">Врио губернатора Игорь Васильев осмотрел крупнейшие стройки Кирова</a>
         <p class="vn-anons-excerpt">3 августа новый глава Кировской области Игорь Васильев побывал на крупнейших объектах строительства областного центра. Первой точкой в маршруте Васильева стала строительная…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Блоги">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Блоги</span>
           <span>03.08.2016</span>
@@ -2582,7 +2582,7 @@
         <a class="vn-anons-title" href="03_nuzhna-vasha-pomoshh-2.htm">Нужна Ваша помощь</a>
         <p class="vn-anons-excerpt">Гуманитарный Фонд «Родной Край» выражает огромную благодарность жительнице Германии Эльвире Шмидт за посланные денежные средства на оплату съемного жилья для семьи с детьми…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>03.08.2016</span>
@@ -2591,7 +2591,7 @@
         <a class="vn-anons-title" href="03_devushek-obokrali-na-gorodskom-plyazhe.htm">В Кирове двух девушек обокрали на городском пляже</a>
         <p class="vn-anons-excerpt">Во вторник, 2 августа около двух часов дня на городском пляже в районе старого моста две девушки, буквально, на пять минут оставив сумки с вещами без присмотра, пошли искупаться.…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>03.08.2016</span>
@@ -2600,7 +2600,7 @@
         <a class="vn-anons-title" href="03_sobaku-na-glazax-u-detej.htm">Житель Кирово-Чепецка утопил собаку на глазах у детей</a>
         <p class="vn-anons-excerpt">Жестокая расправа над животным произошла 23 июля на берегу Вятки недалеко от улицы Колхозной. Как сообщают в Кирово-Чепецской городской прокуратуре, местный житель поймал собаку…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>03.08.2016</span>
@@ -2609,7 +2609,7 @@
         <a class="vn-anons-title" href="03_s-nozhom-na-prodavca-magazina.htm">В Кирове грабитель напал с ножом на продавца магазина</a>
         <p class="vn-anons-excerpt">Инцидент произошел 31 июля около трех часов ночи в круглосуточном минимаркете в районе пересечения улиц Воровского и Сурикова города Кирова. По информации УМВД по Кировской…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>03.08.2016</span>
@@ -2618,7 +2618,7 @@
         <a class="vn-anons-title" href="03_kirove-na-mesyac-ogranichili-dvizhenie.htm">На улице Калинина в Кирове на месяц ограничили движение</a>
         <p class="vn-anons-excerpt">До 17.00 1 сентября будет временно ограничено движение всех видов автотранспорта по улице Калинина в районе дома № 55. Как поясняют в администрации города, неудобства связаны с…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>03.08.2016</span>
@@ -2627,7 +2627,7 @@
         <a class="vn-anons-title" href="03_prodazhu-shkolnogo-avtobusa-na-metallolom.htm">В Советске директору ДЮСШ грозит срок за продажу школьного автобуса на металлолом</a>
         <p class="vn-anons-excerpt">Прокуратура Советского района инициировала возбуждение уголовного дела в отношении директора ДЮСШ города Советска Татьяны Филимоновой. Как показала проверка, проведенная…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>03.08.2016</span>
@@ -2636,7 +2636,7 @@
         <a class="vn-anons-title" href="03_v-osincax-narushaet-trebovaniya-aviabezopasnosti.htm">ОНФ: Размещение полигона ТБО в Осинцах нарушает требования авиабезопасности</a>
         <p class="vn-anons-excerpt">Военная прокуратура подтвердила выводы экспертов Общероссийского народного фронта о том, что размещение полигона в деревне Осинцы Слободского района противоречит Федеральным…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>02.08.2016</span>
@@ -2645,7 +2645,7 @@
         <a class="vn-anons-title" href="02_i-chem-oni-tam-zanimayutsya.htm">Галицких об экс-директоре лагеря в Алуште: «Я пришел в шок, когда мне начали докладывать, кто туда заехал и чем они там занимаются»</a>
         <p class="vn-anons-excerpt">Кировским правительством было принято решение о смене директора в лагере имени Володи Дубинина в Алуште. Как уточнил Александр Галицких, «смена прошла по причине неэффективного…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Блоги">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Блоги</span>
           <span>02.08.2016</span>
@@ -2654,7 +2654,7 @@
         <a class="vn-anons-title" href="02_obyavlyayu-blagodarnost-glave-podosinovskogo-rajona.htm">Объявляю благодарность главе Подосиновского района!</a>
         <p class="vn-anons-excerpt">На днях побывал в Подосиновском районе. Был в Демьяново, в селе Яхреньга, конечно, в самом Подосиновце с людьми встретился. Столкнулся с такой ситуацией. Понятно, как в России…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Народные новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Народные новости</span>
           <span>02.08.2016</span>
@@ -2663,7 +2663,7 @@
         <a class="vn-anons-title" href="02_dolzhnosti-glavnogo-vracha-oblastnogo-onkocentra.htm">Не настала ли пора прогнать с должности главного врача областного онкоцентра?</a>
         <p class="vn-anons-excerpt">Сегодня, 1 августа,в очередной раз в онкоцентре Кирова сломался ускоритель, которым облучают онкологических больных. И это далеко не в первый раз. Почему его ремонтируют по…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Народные новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Народные новости</span>
           <span>02.08.2016</span>
@@ -2672,7 +2672,7 @@
         <a class="vn-anons-title" href="02_35-gradusov-bez-goryachej-vody.htm">В жару 35 градусов без горячей воды</a>
         <p class="vn-anons-excerpt">В середине июня в доме №55 по ул. Горького отключили горячую воду, причем без всякого оповещения. 1 августа воду наконец дали, но уже успели повесить еще одно объявление: воды не…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Блоги">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Блоги</span>
           <span>02.08.2016</span>
@@ -2681,7 +2681,7 @@
         <a class="vn-anons-title" href="02_ugolovnye-spiski.htm">Уголовные списки</a>
         <p class="vn-anons-excerpt">На прошлой неделе областной избирком снял с выборов в Заксобрание трех кандидатов от «Справедливой России», которые утаили факт своей судимости. Так, справедливоросс Сергей…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>02.08.2016</span>
@@ -2690,7 +2690,7 @@
         <a class="vn-anons-title" href="02_10_brakov-prixoditsya-9-razvodov.htm">В Кировской области на 10 браков приходится 9 разводов</a>
         <p class="vn-anons-excerpt">свадьбаВ министерстве юстиции Кировской области подвели итоги регистрации актов гражданского состояния за первое полугодие 2016 года.Так, всего за это время органами ЗАГС…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>02.08.2016</span>
@@ -2699,7 +2699,7 @@
         <a class="vn-anons-title" href="02_ekonomiku-kirovo-chepecka-xotyat-diversificirovat.htm">Экономику Кирово-Чепецка хотят диверсифицировать</a>
         <p class="vn-anons-excerpt">Во вторник, 2 августа в Кирове стартовал конвент «Малый и средний бизнес – драйвер развития экономики муниципалитетов с монопрофильным типом экономики». Его организатором…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>02.08.2016</span>
@@ -2708,7 +2708,7 @@
         <a class="vn-anons-title" href="02_otopitelnogo-sezona-v-poselke-rudnichnyj.htm">Следователи назвали виновного в срыве отопительного сезона в поселке Рудничный</a>
         <p class="vn-anons-excerpt">Следственное управление СК РФ по Кировской области завершило расследование уголовного дела в отношении сотрудника КОГУП «Облкоммунсервис», обвиняемого в халатности. Напомним, это…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>02.08.2016</span>
@@ -2717,7 +2717,7 @@
         <a class="vn-anons-title" href="02_lipovom-sajte-po-prodazhe-pilomateriala.htm">1,5 млн рублей заработал котельничанин на «липовом» сайте по продаже пиломатериала</a>
         <p class="vn-anons-excerpt">В Котельниче вынесли приговор местному жителю, который обвинялся в совершении мошенничества в особо крупном размере. Как следует из материалов дела, еще в 2013 году мужчина…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>02.08.2016</span>
@@ -2726,7 +2726,7 @@
         <a class="vn-anons-title" href="02_gazifikacii-kirovskoj-oblasti-budut-uvelicheny.htm">Игорь Васильев: «Темпы газификации Кировской области будут увеличены»</a>
         <p class="vn-anons-excerpt">Врио губернатора Игорь Васильев 1 августа встретился с председателем Совета директоров ПАО «Газпром» Виктором Зубковым. Встреча состоялась сегодня в центральном офисе ПАО…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>02.08.2016</span>
@@ -2735,7 +2735,7 @@
         <a class="vn-anons-title" href="02_igor-vasilev-ugodil-kirovskim-politikam.htm">Опыт, связи, нейтралитет. Чем новый глава региона Игорь Васильев угодил кировским политикам</a>
         <p class="vn-anons-excerpt">Назначение бывшего главы Росреестра Игоря Васильева временно исполняющим обязанности губернатора Кировской области в целом позитивно оценили все ведущие политические партии…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Блоги">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Блоги</span>
           <span>01.08.2016</span>
@@ -2744,7 +2744,7 @@
         <a class="vn-anons-title" href="01_vyatka-xolmogory-svyaz-vremen.htm">Вятка-Холмогоры – связь времен…</a>
         <p class="vn-anons-excerpt">Не так давно посчастливилось побывать впервые в Архангельске и в селах Архангельской области – Холмогорах и Ломоносово. Архангельский край, как известно, имеет давние связи с…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Блоги">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Блоги</span>
           <span>01.08.2016</span>
@@ -2753,7 +2753,7 @@
         <a class="vn-anons-title" href="01_obyavlyaet-ceny-na-krossover-creta.htm">Hyundai объявляет цены на кроссовер Creta</a>
         <p class="vn-anons-excerpt">Сегодня, 22 июля 2016 года, компания «Хендэ Мотор СНГ» объявляет цены на новый кроссовер Hyundai Creta . Новинка максимально адаптирована к российским дорожным и климатическим…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>01.08.2016</span>
@@ -2762,7 +2762,7 @@
         <a class="vn-anons-title" href="01_v-tom-chisle-1-rebenok.htm">За выходные на водоемах Кировской области утонуло 5 человек, в том числе 1 ребенок</a>
         <p class="vn-anons-excerpt">В последние выходные июля в органы внутренних дел Кировской области поступило 5 сообщений об утонувших людях. Так, в субботу, 30 июля около 2 часов ночи в Котельниче при купании…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>01.08.2016</span>
@@ -2771,7 +2771,7 @@
         <a class="vn-anons-title" href="01_na-prodazhu-15-obektov-nedvizhimosti.htm">Кировская мэрия выставила на продажу 15 объектов недвижимости</a>
         <p class="vn-anons-excerpt">Департамент муниципальной собственности администрации города Кирова объявил торги по продаже 15 объектов муниципального имущества. В частности, на аукцион, объявленный на 10…</p>
       </div>
-      <div class="vn-anons-item">
+      <div class="vn-anons-item" data-rubric="Новости">
         <div class="vn-month-article-meta">
           <span class="vn-month-article-rubric">Новости</span>
           <span>01.08.2016</span>
