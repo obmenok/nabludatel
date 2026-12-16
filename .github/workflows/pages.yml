@@ -25,8 +25,13 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-      - name: Build search index
+      - name: Build main search index (articles & news)
         run: npx -y pagefind --site . --glob "**/*.{htm,html}" --force-language ru
+      - name: Build optional reader comments search index (2010-2019)
+        run: |
+          python3 .github/scripts/build_comments_index.py --site . --out /tmp/pf_comments
+          npx -y pagefind --site /tmp/pf_comments --output-path ./pagefind_comments --glob "**/*.htm" --force-language ru
+          rm -rf /tmp/pf_comments
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

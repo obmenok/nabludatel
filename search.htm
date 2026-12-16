@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Поиск по архиву (1991–2010) — «Вятский Наблюдатель»</title>
-<meta name="description" content="Полнотекстовый поиск по архиву газеты «Вятский Наблюдатель» за 1991–2010 годы.">
+<title>Поиск по архиву (1991–2019) — «Вятский Наблюдатель»</title>
+<meta name="description" content="Полнотекстовый поиск по архиву газеты «Вятский Наблюдатель» за 1991–2019 годы с возможностью поиска по комментариям читателей.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://obmenok.github.io/nabludatel/search.htm">
 <meta property="og:site_name" content="Вятский Наблюдатель">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Поиск по архиву (1991–2010) — «Вятский Наблюдатель»">
-<meta property="og:description" content="Полнотекстовый поиск по архиву газеты «Вятский Наблюдатель» за 1991–2010 годы.">
+<meta property="og:title" content="Поиск по архиву (1991–2019) — «Вятский Наблюдатель»">
+<meta property="og:description" content="Полнотекстовый поиск по архиву газеты «Вятский Наблюдатель» за 1991–2019 годы с возможностью поиска по комментариям читателей.">
 <meta property="og:url" content="https://obmenok.github.io/nabludatel/search.htm">
 <link rel="icon" href="favicon.ico">
 <script>(function(){try{var t=localStorage.getItem('vn_theme');if(t==='retro')document.documentElement.setAttribute('data-theme','retro');if(localStorage.getItem('vn_dark')==='1')document.documentElement.setAttribute('data-dark','1');var f=parseInt(localStorage.getItem('vn_font')||'0',10);if(f>=15&&f<=24)document.documentElement.style.setProperty('--article-size',f+'px');}catch(e){}})();</script>
@@ -21,7 +21,7 @@
 <div class="vn-topbar" data-pagefind-ignore>
   <div class="vn-wrap vn-topbar-inner">
     <div class="vn-topbar-meta">
-      <span>Цифровой архив газеты «Вятский Наблюдатель» • 1991–2010</span>
+      <span>Цифровой архив газеты «Вятский Наблюдатель» • 1991–2019</span>
     </div>
     <div class="vn-controls">
       
@@ -38,11 +38,11 @@
         <img class="vn-logo-img" src="assets/logo.png" alt="Информационно-аналитический еженедельник «Вятский Наблюдатель»" width="763" height="124">
       </a>
       <div class="vn-retro-banner">Информационно-аналитический еженедельник &laquo;Вятский Наблюдатель&raquo;</div>
-      <p class="vn-tagline">Архив номеров 1991–2010 • Киров (Вятка)</p>
+      <p class="vn-tagline">Архив 1991–2019 • Киров (Вятка)</p>
     </div>
     <nav class="vn-nav" aria-label="Основная навигация">
       <div class="vn-nav-links">
-        <a href="index.htm">Архив номеров</a>
+        <a href="index.htm">Архив</a>
         <a href="search.htm" class="active">Поиск</a>
         <a href="lentad36b.htm">Лента новостей</a>
         <a href="guestbook/guestbook.htm">Гостевая</a>
@@ -59,35 +59,86 @@
 <main class="vn-main">
   <div class="vn-wrap">
     <div class="vn-search-box">
-      <h1>Поиск по архиву (1991–2010)</h1>
-      <p class="vn-search-note">Полнотекстовый поиск по всем номерам «Вятского Наблюдателя» за 1991–2010 годы, ленте новостей и гостевой книге. Можно фильтровать результаты по году и рубрике.</p>
+      <h1>Поиск по архиву (1991–2019)</h1>
+      <p class="vn-search-note">Полнотекстовый поиск по всем выпускам и публикациям «Вятского Наблюдателя» за 1991–2019 годы, ленте новостей и гостевой книге. Можно фильтровать результаты по году и рубрике.</p>
+      <div class="vn-search-options">
+        <label class="vn-search-checkbox">
+          <input type="checkbox" id="vn-include-comments">
+          <span>Искать также по комментариям читателей (2010–2019)</span>
+        </label>
+        <span class="vn-search-opt-hint">~145 000 реплик читателей • по умолчанию поиск идёт только по статьям</span>
+      </div>
       <div id="search"></div>
     </div>
     <script src="pagefind/pagefind-ui.js"></script>
     <script>
     window.addEventListener('DOMContentLoaded', function () {
       var base = location.pathname.replace(/[^/]*$/, '');
-      var ui = new PagefindUI({
-        element: '#search',
-        baseUrl: base,
-        showImages: false,
-        showSubResults: false,
-        resetStyles: false,
-        autofocus: true,
-        translations: {
-          placeholder: 'Введите слово или фразу…',
-          clear_search: 'Очистить',
-          load_more: 'Показать ещё',
-          search_label: 'Поиск по архиву',
-          filters_label: 'Фильтры',
-          zero_results: 'По запросу «[SEARCH_TERM]» ничего не найдено',
-          many_results: 'Найдено [COUNT] материалов по запросу «[SEARCH_TERM]»',
-          one_result: 'Найден 1 материал по запросу «[SEARCH_TERM]»',
-          searching: 'Ищу «[SEARCH_TERM]»…'
+      var cb = document.getElementById('vn-include-comments');
+      var params = new URLSearchParams(location.search);
+      var initialQ = params.get('q') || '';
+      if (params.get('comments') === '1') {
+        cb.checked = true;
+      }
+
+      var ui = null;
+      function mountSearch(queryText) {
+        var host = document.getElementById('search');
+        host.innerHTML = '';
+        var opts = {
+          element: '#search',
+          baseUrl: base,
+          showImages: false,
+          showSubResults: false,
+          resetStyles: false,
+          autofocus: true,
+          processResult: function (result) {
+            if (result && result.meta && result.meta.title && result.meta.title.indexOf('💬 Комментарии:') === 0) {
+              if (result.url && result.url.indexOf('#') === -1) {
+                result.url = result.url + '#comments';
+              }
+            }
+            return result;
+          },
+          translations: {
+            placeholder: cb.checked ? 'Введите слово для поиска по статьям и комментариям…' : 'Введите слово или фразу…',
+            clear_search: 'Очистить',
+            load_more: 'Показать ещё',
+            search_label: 'Поиск по архиву',
+            filters_label: 'Фильтры',
+            zero_results: 'По запросу «[SEARCH_TERM]» ничего не найдено',
+            many_results: 'Найдено [COUNT] материалов по запросу «[SEARCH_TERM]»',
+            one_result: 'Найден 1 материал по запросу «[SEARCH_TERM]»',
+            searching: 'Ищу «[SEARCH_TERM]»…'
+          }
+        };
+        if (cb.checked) {
+          opts.mergeIndex = [{
+            bundlePath: base + 'pagefind_comments/',
+            baseUrl: base,
+            indexWeight: 0.65
+          }];
         }
+        ui = new PagefindUI(opts);
+        if (queryText) {
+          ui.triggerSearch(queryText);
+        }
+      }
+
+      mountSearch(initialQ);
+
+      cb.addEventListener('change', function () {
+        var inp = document.querySelector('#search .pagefind-ui__search-input');
+        var curQ = inp ? inp.value.trim() : '';
+        try {
+          var u = new URL(location.href);
+          if (cb.checked) u.searchParams.set('comments', '1');
+          else u.searchParams.delete('comments');
+          if (curQ) u.searchParams.set('q', curQ);
+          history.replaceState(null, '', u.toString());
+        } catch (e) {}
+        mountSearch(curQ);
       });
-      var q = new URLSearchParams(location.search).get('q');
-      if (q) { ui.triggerSearch(q); }
     });
     </script>
   </div>
@@ -104,7 +155,7 @@
       <a href="about.htm">О газете</a>
       <a href="history.htm">История газеты (справка ИИ)</a>
     </div>
-    <p>&laquo;Вятский наблюдатель&raquo; &bull; Исторический цифровой архив 1991–2010 гг. (восстановлен из CD-версии и Wayback Machine).</p>
+    <p>&laquo;Вятский наблюдатель&raquo; &bull; Исторический цифровой архив 1991–2019 гг. (восстановлен из CD-версии и Wayback Machine).</p>
     <p>При использовании материалов ссылка на первоисточник обязательна.</p>
   </div>
 </footer>
