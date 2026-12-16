@@ -503,6 +503,16 @@ html[data-dark="1"]:not([data-theme="retro"]) .vn-logo-img {
   margin-top: 14px;
 }
 
+.vn-foreword p.vn-foreword-note {
+  margin: 18px 0 0;
+  padding-top: 12px;
+  border-top: 1px solid var(--rule);
+  font-family: var(--font-sans);
+  font-size: 13.5px;
+  line-height: 1.55;
+  color: var(--muted);
+}
+
 /* ---------- Year Page: Months & Issues ---------- */
 .vn-pager {
   display: flex;
