@@ -1866,24 +1866,61 @@ html[data-theme="retro"] button.vn-rubric-pill.active {
 }
 
 .vn-lead-figure {
-  margin: 0 0 20px;
+  margin: 0 0 22px;
 }
 
 .vn-lead-figure img {
   display: block;
-  width: 100%;
-  max-height: 520px;
-  object-fit: cover;
+  max-width: 100%;
+  width: auto;
+  max-height: 540px;
+  margin: 0 auto;
   border-radius: 4px;
   border: 1px solid var(--rule);
 }
 
-.vn-lead-caption {
-  margin-top: 6px;
+.vn-lead-caption,
+.vn-inline-figure figcaption {
+  margin-top: 7px;
   font-family: var(--font-sans);
   font-size: 13px;
   color: var(--muted);
   line-height: 1.45;
+  text-align: center;
+}
+
+.vn-inline-figure {
+  margin: 18px 0;
+  text-align: center;
+}
+
+.vn-inline-figure img {
+  display: block;
+  max-width: 100%;
+  width: auto;
+  max-height: 540px;
+  margin: 0 auto;
+  border-radius: 4px;
+  border: 1px solid var(--rule);
+}
+
+.vn-inline-portrait {
+  float: left;
+  margin: 4px 16px 10px 0;
+  max-width: 130px;
+}
+
+.vn-inline-portrait img {
+  display: block;
+  border-radius: 4px;
+  border: 1px solid var(--rule);
+}
+
+html[data-theme="retro"] .vn-lead-figure img,
+html[data-theme="retro"] .vn-inline-figure img,
+html[data-theme="retro"] .vn-inline-portrait img {
+  border-radius: 0;
+  border: 1px solid #999999;
 }
 
 /* ---------- Threaded Reader Comments ---------- */
